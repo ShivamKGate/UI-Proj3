@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-12-04T04:37:35Z",
+  "sizes": {
+    "sizes": {
+      "exports_mb": 8.82,
+      "processed_mb": 8.32,
+      "raw_mb": 193.49
+    },
+    "issues": [],
+    "oversize_files": []
+  },
+  "exports_valid_json": {
+    "files_checked": 30,
+    "invalid": []
+  },
+  "export_schema": {
+    "issues": []
+  },
+  "sources_resolve": {
+    "issues": []
+  },
+  "fred_coverage": {
+    "series_checked": 17,
+    "issues": []
+  },
+  "evidence_http_urls": {
+    "issues": []
+  },
+  "timeline_counts": {
+    "dotcom": {
+      "events": 17,
+      "verified": 17,
+      "needs_review": 0
+    },
+    "housing": {
+      "events": 17,
+      "verified": 16,
+      "needs_review": 1
+    },
+    "china_property": {
+      "events": 14,
+      "verified": 11,
+      "needs_review": 3
+    },
+    "ai": {
+      "events": 15,
+      "verified": 15,
+      "needs_review": 0
+    }
+  },
+  "corporate_spot_check": {
+    "checks": [
+      {
+        "ticker": "NVDA",
+        "fy_end": "2024-01-28",
+        "revenue": 60922000000.0,
+        "ok": true
+      },
+      {
+        "ticker": "AMZN",
+        "fy_end": "2020-12-31",
+        "net_income": 21331000000.0,
+        "ok": true
+      }
+    ],
+    "issues": []
+  }
+}

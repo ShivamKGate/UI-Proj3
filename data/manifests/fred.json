@@ -1,0 +1,392 @@
+[
+  {
+    "source": "FRED (fredgraph CSV)",
+    "series_or_id": "NASDAQCOM",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
+    "local_path": "raw/fred/NASDAQCOM.csv",
+    "retrieved_at": "2026-12-04T02:57:35Z",
+    "description": "NASDAQ Composite Index",
+    "coverage_start": "1971-02-05",
+    "coverage_end": "2026-12-02",
+    "record_count": 14075,
+    "file_size_bytes": 281837,
+    "units": "Index",
+    "frequency": "D",
+    "license": "FRED Terms of Use \u2014 attribution St. Louis Fed; provider restrictions may apply (see individual series pages).",
+    "sha256": "288ced8299aa6aa9894b572a56cc8c7a19c50522406511490573f6404709d47b",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "dotcom",
+        "ai"
+      ]
+    }
+  },
+  {
+    "source": "FRED (fredgraph CSV)",
+    "series_or_id": "SP500",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500",
+    "local_path": "raw/fred/SP500.csv",
+    "retrieved_at": "2026-12-04T02:57:35Z",
+    "description": "S&P 500 (FRED copy, last 10 years)",
+    "coverage_start": "2016-12-05",
+    "coverage_end": "2026-12-02",
+    "record_count": 2512,
+    "file_size_bytes": 48903,
+    "units": "Index",
+    "frequency": "D",
+    "license": "FRED Terms of Use \u2014 attribution St. Louis Fed; provider restrictions may apply (see individual series pages).",
+    "sha256": "8753d5061be332b57d6288f3ac4685ec340729ed5107b7de190ed3b634724936",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "ai",
+        "housing"
+      ]
+    }
+  },
+  {
+    "source": "FRED (fredgraph CSV)",
+    "series_or_id": "FEDFUNDS",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
+    "local_path": "raw/fred/FEDFUNDS.csv",
+    "retrieved_at": "2026-12-04T02:57:35Z",
+    "description": "Federal Funds Effective Rate",
+    "coverage_start": "1954-07-01",
+    "coverage_end": "2026-11-01",
+    "record_count": 869,
+    "file_size_bytes": 13991,
+    "units": "Percent",
+    "frequency": "M",
+    "license": "FRED Terms of Use \u2014 attribution St. Louis Fed; provider restrictions may apply (see individual series pages).",
+    "sha256": "7e5e2231b51b81124cf04ec3b8bb9c0fa789fa61a18d0de72560683ab8c02849",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "dotcom",
+        "housing",
+        "ai"
+      ]
+    }
+  },
+  {
+    "source": "FRED (fredgraph CSV)",
+    "series_or_id": "UNRATE",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
+    "local_path": "raw/fred/UNRATE.csv",
+    "retrieved_at": "2026-12-04T02:57:36Z",
+    "description": "US Unemployment Rate",
+    "coverage_start": "1948-01-01",
+    "coverage_end": "2026-10-01",
+    "record_count": 945,
+    "file_size_bytes": 14226,
+    "units": "Percent",
+    "frequency": "M",
+    "license": "FRED Terms of Use \u2014 attribution St. Louis Fed; provider restrictions may apply (see individual series pages).",
+    "sha256": "fb669461abc34e00324b940be6bad1c7f89117652f28587196a7b8bf4a9f56a1",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "dotcom",
+        "housing",
+        "ai"
+      ]
+    }
+  },
+  {
+    "source": "FRED (fredgraph CSV)",
+    "series_or_id": "GDPC1",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1",
+    "local_path": "raw/fred/GDPC1.csv",
+    "retrieved_at": "2026-12-04T02:57:36Z",
+    "description": "US Real GDP (chained 2017 USD)",
+    "coverage_start": "1947-01-01",
+    "coverage_end": "2026-07-01",
+    "record_count": 319,
+    "file_size_bytes": 6548,
+    "units": "Billions",
+    "frequency": "Q",
+    "license": "FRED Terms of Use \u2014 attribution St. Louis Fed; provider restrictions may apply (see individual series pages).",
+    "sha256": "594247814923b76d0e9bc868d8e4f8c7fe67c7353cb6f98230c031690c23f6aa",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "dotcom",
+        "housing",
+        "ai"
+      ]
+    }
+  },
+  {
+    "source": "FRED (fredgraph CSV)",
+    "series_or_id": "INDPRO",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO",
+    "local_path": "raw/fred/INDPRO.csv",
+    "retrieved_at": "2026-12-04T02:57:36Z",
+    "description": "Industrial Production Index",
+    "coverage_start": "1919-01-01",
+    "coverage_end": "2026-10-01",
+    "record_count": 1294,
+    "file_size_bytes": 24442,
+    "units": "Index",
+    "frequency": "M",
+    "license": "FRED Terms of Use \u2014 attribution St. Louis Fed; provider restrictions may apply (see individual series pages).",
+    "sha256": "a21151ab655b27472b4f1d0a0ff5d6f72d85f99334ca2b9527cc4d6629465554",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing",
+        "ai"
+      ]
+    }
+  },
+  {
+    "source": "FRED (fredgraph CSV)",
+    "series_or_id": "CPIAUCSL",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
+    "local_path": "raw/fred/CPIAUCSL.csv",
+    "retrieved_at": "2026-12-04T02:57:36Z",
+    "description": "CPI for All Urban Consumers: All Items",
+    "coverage_start": "1947-01-01",
+    "coverage_end": "2026-10-01",
+    "record_count": 957,
+    "file_size_bytes": 17782,
+    "units": "Index",
+    "frequency": "M",
+    "license": "FRED Terms of Use \u2014 attribution St. Louis Fed; provider restrictions may apply (see individual series pages).",
+    "sha256": "c9be2d4909ffd28d91f07df5d113151b0fe7ba602144ee6fd453d3bc8426efde",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "dotcom",
+        "housing",
+        "ai"
+      ]
+    }
+  },
+  {
+    "source": "FRED (fredgraph CSV)",
+    "series_or_id": "M2SL",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL",
+    "local_path": "raw/fred/M2SL.csv",
+    "retrieved_at": "2026-12-04T02:57:37Z",
+    "description": "M2 Money Supply",
+    "coverage_start": "1959-01-01",
+    "coverage_end": "2026-10-01",
+    "record_count": 814,
+    "file_size_bytes": 14645,
+    "units": "Billions",
+    "frequency": "M",
+    "license": "FRED Terms of Use \u2014 attribution St. Louis Fed; provider restrictions may apply (see individual series pages).",
+    "sha256": "76f38c370c4d9d14d59a6b1190501d8af5abc073549791b6f3dda424634cfd09",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "dotcom",
+        "ai"
+      ]
+    }
+  },
+  {
+    "source": "FRED (fredgraph CSV)",
+    "series_or_id": "CSUSHPINSA",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CSUSHPINSA",
+    "local_path": "raw/fred/CSUSHPINSA.csv",
+    "retrieved_at": "2026-12-04T02:57:37Z",
+    "description": "Case-Shiller US National Home Price Index",
+    "coverage_start": "1987-01-01",
+    "coverage_end": "2026-09-01",
+    "record_count": 477,
+    "file_size_bytes": 8935,
+    "units": "Index",
+    "frequency": "M",
+    "license": "FRED Terms of Use \u2014 attribution St. Louis Fed; provider restrictions may apply (see individual series pages).",
+    "sha256": "1b320d8d863e3d6d79ca6584ce9b44a2fb497cb60697d9d82691a9c6534fe60b",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing"
+      ]
+    }
+  },
+  {
+    "source": "FRED (fredgraph CSV)",
+    "series_or_id": "MORTGAGE30US",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US",
+    "local_path": "raw/fred/MORTGAGE30US.csv",
+    "retrieved_at": "2026-12-04T02:57:37Z",
+    "description": "30-Year Fixed Mortgage Average",
+    "coverage_start": "1971-04-02",
+    "coverage_end": "2026-12-03",
+    "record_count": 2906,
+    "file_size_bytes": 47091,
+    "units": "Percent",
+    "frequency": "W",
+    "license": "FRED Terms of Use \u2014 attribution St. Louis Fed; provider restrictions may apply (see individual series pages).",
+    "sha256": "47ebd368f86154c1a1c96d65bc38435e6370735117d930bd81ce46d9aea5af34",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing"
+      ]
+    }
+  },
+  {
+    "source": "FRED (fredgraph CSV)",
+    "series_or_id": "DRSFRMACBS",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRSFRMACBS",
+    "local_path": "raw/fred/DRSFRMACBS.csv",
+    "retrieved_at": "2026-12-04T02:57:38Z",
+    "description": "Delinquency Rate on Single-Family Residential Mortgages",
+    "coverage_start": "1991-01-01",
+    "coverage_end": "2026-07-01",
+    "record_count": 143,
+    "file_size_bytes": 2329,
+    "units": "Percent",
+    "frequency": "Q",
+    "license": "FRED Terms of Use \u2014 attribution St. Louis Fed; provider restrictions may apply (see individual series pages).",
+    "sha256": "603bb0d27e9022b002318d85d3385747c49d0679b58594ad735e95363b97d286",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing"
+      ]
+    }
+  },
+  {
+    "source": "FRED (fredgraph CSV)",
+    "series_or_id": "TDSP",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TDSP",
+    "local_path": "raw/fred/TDSP.csv",
+    "retrieved_at": "2026-12-04T02:57:38Z",
+    "description": "Household Debt Service Payments as % of DPI",
+    "coverage_start": "2005-01-01",
+    "coverage_end": "2026-04-01",
+    "record_count": 86,
+    "file_size_bytes": 1825,
+    "units": "Percent",
+    "frequency": "Q",
+    "license": "FRED Terms of Use \u2014 attribution St. Louis Fed; provider restrictions may apply (see individual series pages).",
+    "sha256": "7c9538093b5b4c6245dc4245dcb810c0c3fcf5d380300dc75f4a172ac7f0eda8",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing"
+      ]
+    }
+  },
+  {
+    "source": "FRED (fredgraph CSV)",
+    "series_or_id": "TOTBKCR",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TOTBKCR",
+    "local_path": "raw/fred/TOTBKCR.csv",
+    "retrieved_at": "2026-12-04T02:57:38Z",
+    "description": "Bank Credit, All Commercial Banks",
+    "coverage_start": "1973-01-03",
+    "coverage_end": "2026-11-18",
+    "record_count": 2812,
+    "file_size_bytes": 59425,
+    "units": "Billions",
+    "frequency": "W",
+    "license": "FRED Terms of Use \u2014 attribution St. Louis Fed; provider restrictions may apply (see individual series pages).",
+    "sha256": "39b4c1e9f692d3009ade6bfa2ead08e639e5b4fd0e4e837cd8f90b2a2047b78e",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing"
+      ]
+    }
+  },
+  {
+    "source": "FRED (fredgraph CSV)",
+    "series_or_id": "VIXCLS",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
+    "local_path": "raw/fred/VIXCLS.csv",
+    "retrieved_at": "2026-12-04T02:57:39Z",
+    "description": "CBOE Volatility Index: VIX",
+    "coverage_start": "1990-01-02",
+    "coverage_end": "2026-12-02",
+    "record_count": 9330,
+    "file_size_bytes": 162190,
+    "units": "Index",
+    "frequency": "D",
+    "license": "FRED Terms of Use \u2014 attribution St. Louis Fed; provider restrictions may apply (see individual series pages).",
+    "sha256": "6cf8af68d19c4d5ca8db2585611f7adc2270e99a89003ddadaaa4afdba75d98d",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "dotcom",
+        "housing",
+        "ai"
+      ]
+    }
+  },
+  {
+    "source": "FRED (fredgraph CSV)",
+    "series_or_id": "WALCL",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL",
+    "local_path": "raw/fred/WALCL.csv",
+    "retrieved_at": "2026-12-04T02:57:39Z",
+    "description": "Federal Reserve Total Assets",
+    "coverage_start": "2002-12-18",
+    "coverage_end": "2026-12-02",
+    "record_count": 1251,
+    "file_size_bytes": 23491,
+    "units": "Millions",
+    "frequency": "W",
+    "license": "FRED Terms of Use \u2014 attribution St. Louis Fed; provider restrictions may apply (see individual series pages).",
+    "sha256": "00c8490cfe5cb4d1a92eb0281f89ebb499b391ee819b9b72c4b2344aa2166cd8",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing",
+        "ai"
+      ]
+    }
+  },
+  {
+    "source": "FRED (fredgraph CSV)",
+    "series_or_id": "HOUST",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST",
+    "local_path": "raw/fred/HOUST.csv",
+    "retrieved_at": "2026-12-04T02:57:39Z",
+    "description": "Housing Starts: Total New Privately Owned",
+    "coverage_start": "1959-01-01",
+    "coverage_end": "2026-10-01",
+    "record_count": 814,
+    "file_size_bytes": 12953,
+    "units": "Thousands",
+    "frequency": "M",
+    "license": "FRED Terms of Use \u2014 attribution St. Louis Fed; provider restrictions may apply (see individual series pages).",
+    "sha256": "25cddb53a96d534c100693789b58842e29ac58da83520380e8aa346458b67457",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing"
+      ]
+    }
+  },
+  {
+    "source": "FRED (fredgraph CSV)",
+    "series_or_id": "BAMLH0A0HYM2",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
+    "local_path": "raw/fred/BAMLH0A0HYM2.csv",
+    "retrieved_at": "2026-12-04T02:57:39Z",
+    "description": "ICE BofA US High Yield Index Option-Adjusted Spread",
+    "coverage_start": "2023-12-04",
+    "coverage_end": "2026-12-02",
+    "record_count": 786,
+    "file_size_bytes": 12702,
+    "units": "Percent",
+    "frequency": "D",
+    "license": "FRED Terms of Use \u2014 attribution St. Louis Fed; provider restrictions may apply (see individual series pages).",
+    "sha256": "641ffd152632007cf9faa0d68b9773666f1998f3a1e8178d10a89ffb0884d3c1",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing",
+        "ai"
+      ]
+    }
+  }
+]

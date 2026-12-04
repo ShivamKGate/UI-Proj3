@@ -1,0 +1,90 @@
+[
+  {
+    "source": "Epoch AI",
+    "series_or_id": "notable_ai_models",
+    "url": "https://epoch.ai/data/notable_ai_models.csv",
+    "local_path": "raw/ai/notable_ai_models.csv",
+    "retrieved_at": "2026-12-04T03:05:26Z",
+    "description": "Epoch AI \u2014 notable AI models with parameters, training compute, dataset size.",
+    "coverage_start": null,
+    "coverage_end": null,
+    "record_count": 1102,
+    "file_size_bytes": 2298776,
+    "units": null,
+    "frequency": null,
+    "license": "Epoch AI \u2014 Creative Commons Attribution 4.0 (CC BY 4.0).",
+    "sha256": "18edeb157374fdea1bf54d84facdde404286d349a736d400db7f09a93e9fa5de",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "ai"
+      ]
+    }
+  },
+  {
+    "source": "Epoch AI",
+    "series_or_id": "large_scale_ai_models",
+    "url": "https://epoch.ai/data/large_scale_ai_models.csv",
+    "local_path": "raw/ai/large_scale_ai_models.csv",
+    "retrieved_at": "2026-12-04T03:05:27Z",
+    "description": "Epoch AI \u2014 frontier/large-scale AI models.",
+    "coverage_start": null,
+    "coverage_end": null,
+    "record_count": 538,
+    "file_size_bytes": 1117151,
+    "units": null,
+    "frequency": null,
+    "license": "Epoch AI \u2014 Creative Commons Attribution 4.0 (CC BY 4.0).",
+    "sha256": "29a7ea8bdd883b1342ff19975f83b480f0c21e2ddc687145f63a6de089f7da58",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "ai"
+      ]
+    }
+  },
+  {
+    "source": "Epoch AI",
+    "series_or_id": "ml_hardware",
+    "url": "https://epoch.ai/data/ml_hardware.csv",
+    "local_path": "raw/ai/ml_hardware.csv",
+    "retrieved_at": "2026-12-04T03:05:27Z",
+    "description": "Epoch AI \u2014 ML hardware specs (release date, price, FLOP/s, memory).",
+    "coverage_start": null,
+    "coverage_end": null,
+    "record_count": 183,
+    "file_size_bytes": 104245,
+    "units": null,
+    "frequency": null,
+    "license": "Epoch AI \u2014 Creative Commons Attribution 4.0 (CC BY 4.0).",
+    "sha256": "0d5e978a46f547bd98fc1f1ac364cc01979a7346aeaad343d15dd3897b1a765c",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "ai"
+      ]
+    }
+  },
+  {
+    "source": "Epoch AI",
+    "series_or_id": "ai_supercomputers",
+    "url": "https://epoch.ai/data/ai_supercomputers.csv",
+    "local_path": "raw/ai/ai_supercomputers.csv",
+    "retrieved_at": "2026-12-04T03:05:28Z",
+    "description": "Epoch AI \u2014 AI supercomputer tracker (location, owner, chips, power).",
+    "coverage_start": null,
+    "coverage_end": null,
+    "record_count": 482,
+    "file_size_bytes": 304311,
+    "units": null,
+    "frequency": null,
+    "license": "Epoch AI \u2014 Creative Commons Attribution 4.0 (CC BY 4.0).",
+    "sha256": "4cfab6db793cb4d39868812797756a712d01f8b337ee35341e53fe3c826c650f",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "ai"
+      ]
+    }
+  }
+]

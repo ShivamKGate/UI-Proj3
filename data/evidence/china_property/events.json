@@ -1,0 +1,322 @@
+{
+  "chapter": "china_property",
+  "generated_at": "2026-12-04T03:17:58Z",
+  "event_count": 14,
+  "events": [
+    {
+      "id": "china-2008-stimulus",
+      "date": "2008-11-09",
+      "date_precision": "day",
+      "title": "China announces 4-trillion-yuan (~$586B) stimulus",
+      "description": "The State Council announced a two-year stimulus of RMB 4 trillion directed heavily at infrastructure and public housing. Local-government financing vehicles and property investment expanded sharply.",
+      "category": "formation",
+      "countries": [
+        "CHN"
+      ],
+      "companies": [],
+      "related_indicators": [
+        "NY.GDP.MKTP.CD",
+        "FS.AST.PRVT.GD.ZS"
+      ],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "IMF \u2014 China: 4-Trillion Yuan Stimulus Package",
+          "url": "https://www.imf.org/en/News/Articles/2015/09/28/04/53/socar030609a",
+          "publisher": "International Monetary Fund"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "china-shadow-banking-2013",
+      "date": "2013-06-20",
+      "date_precision": "day",
+      "title": "Chinese interbank cash crunch exposes shadow banking",
+      "description": "Overnight SHIBOR spiked above 13% as the PBoC refused to backstop lenders exposed to wealth-management and shadow-credit vehicles. The event drew international attention to Chinese off-balance-sheet lending.",
+      "category": "warning",
+      "countries": [
+        "CHN"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "medium",
+      "sources": [
+        {
+          "title": "PBoC \u2014 Notice on Reasonably Allocating Liquidity, 24 June 2013",
+          "url": "http://www.pbc.gov.cn/english/130721/2944070/index.html",
+          "publisher": "People's Bank of China"
+        }
+      ],
+      "verification": "needs_review"
+    },
+    {
+      "id": "china-stock-crash-2015",
+      "date": "2015-06-12",
+      "date_precision": "day",
+      "title": "Shanghai Composite peaks; 40% crash follows",
+      "description": "The Shanghai Composite peaked at 5,166 on 12 June 2015 before falling ~40% by August as leveraged margin positions unwound. The episode spilled into property sentiment and foreign-exchange volatility.",
+      "category": "warning",
+      "countries": [
+        "CHN"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "medium",
+      "sources": [
+        {
+          "title": "IMF People's Republic of China Article IV, 2015",
+          "url": "https://www.imf.org/en/Publications/CR/Issues/2016/12/31/People-s-Republic-of-China-2015-Article-IV-Consultation-Press-Release-Staff-Report-Staff-43158",
+          "publisher": "International Monetary Fund"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "china-credit-gap-high",
+      "date": "2019-12-31",
+      "date_precision": "quarter",
+      "title": "Chinese private-sector credit-to-GDP gap peaks above 20 pp",
+      "description": "BIS credit-to-GDP gap statistics show the Chinese non-financial private sector gap peaked above 20 percentage points in 2016\u20132017 and remained elevated by historical early-warning thresholds into 2019.",
+      "category": "warning",
+      "countries": [
+        "CHN"
+      ],
+      "companies": [],
+      "related_indicators": [
+        "BIS_WS_CREDIT_GAP"
+      ],
+      "significance": "medium",
+      "sources": [
+        {
+          "title": "BIS Credit-to-GDP gaps dataset",
+          "url": "https://data.bis.org/topics/CREDIT_GAP",
+          "publisher": "Bank for International Settlements"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "china-three-red-lines",
+      "date": "2020-08-20",
+      "date_precision": "day",
+      "title": "Three Red Lines developer policy announced",
+      "description": "PBoC and MOHURD introduced three leverage ratios (liability-to-asset ex-advance <70%, net gearing <100%, cash-to-short-term-debt >100%) governing real-estate developer borrowing. Non-compliant developers lost access to new interest-bearing debt.",
+      "category": "intervention",
+      "countries": [
+        "CHN"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "IMF People's Republic of China Article IV, 2021",
+          "url": "https://www.imf.org/en/Publications/CR/Issues/2022/01/26/Peoples-Republic-of-China-2021-Article-IV-Consultation-Press-Release-Staff-Report-and-511581",
+          "publisher": "International Monetary Fund"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "china-property-prices-peak",
+      "date": "2021-08-01",
+      "date_precision": "month",
+      "title": "China residential property prices roll over",
+      "description": "According to BIS Selected Residential Property Prices (WS_SPP), China's nominal residential price index peaked in mid-2021 and has declined every subsequent year through the latest observation.",
+      "category": "collapse",
+      "countries": [
+        "CHN"
+      ],
+      "companies": [],
+      "related_indicators": [
+        "BIS_WS_SPP"
+      ],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "BIS Selected Residential Property Prices",
+          "url": "https://data.bis.org/topics/RPP",
+          "publisher": "Bank for International Settlements"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "china-evergrande-default",
+      "date": "2021-12-03",
+      "date_precision": "day",
+      "title": "Evergrande announces inability to meet financial obligations",
+      "description": "China Evergrande Group announced to HKEX that there was no guarantee it could meet its financial obligations following a US$260 million guarantee call, after a 30-day grace period on $82.5 million of offshore bond interest expired without payment.",
+      "category": "trigger",
+      "countries": [
+        "CHN"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "Evergrande HKEX announcement \u2014 guarantor of financial obligations",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1203/2021120300867.pdf",
+          "publisher": "Hong Kong Exchanges and Clearing (HKEXnews)"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "china-evergrande-fitch-default",
+      "date": "2021-12-09",
+      "date_precision": "day",
+      "title": "Fitch declares Evergrande in 'restricted default'",
+      "description": "Fitch Ratings downgraded Evergrande's IDR to 'restricted default' after the group failed to make coupon payments on two USD senior notes within their grace periods.",
+      "category": "trigger",
+      "countries": [
+        "CHN"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "medium",
+      "sources": [
+        {
+          "title": "Fitch rating action \u2014 Evergrande downgrade to RD",
+          "url": "https://www.fitchratings.com/research/corporate-finance/fitch-downgrades-china-evergrande-and-subs-to-rd-on-non-payment-09-12-2021",
+          "publisher": "Fitch Ratings"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "china-pboc-cut-2022",
+      "date": "2022-05-20",
+      "date_precision": "day",
+      "title": "PBoC cuts 5-year LPR by 15 bps",
+      "description": "The People's Bank of China cut the 5-year loan prime rate (the benchmark for most mortgages) by 15 bps to 4.45% \u2014 its largest-ever cut \u2014 to try to arrest the property downturn.",
+      "category": "intervention",
+      "countries": [
+        "CHN"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "medium",
+      "sources": [
+        {
+          "title": "PBoC LPR announcement, 20 May 2022",
+          "url": "http://www.pbc.gov.cn/en/3688247/3688975/4462027/4575907/index.html",
+          "publisher": "People's Bank of China"
+        }
+      ],
+      "verification": "needs_review"
+    },
+    {
+      "id": "china-sunac-restructure",
+      "date": "2023-09-20",
+      "date_precision": "day",
+      "title": "Sunac offshore debt restructuring scheme approved",
+      "description": "Sunac China announced HKEX scheme-of-arrangement approval for its US$9bn offshore debt restructuring, becoming the first major private Chinese developer to complete offshore restructuring post-2021 crisis.",
+      "category": "intervention",
+      "countries": [
+        "CHN"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "medium",
+      "sources": [
+        {
+          "title": "Sunac HKEX announcement on restructuring scheme meeting",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0920/2023092000470.pdf",
+          "publisher": "Hong Kong Exchanges and Clearing (HKEXnews)"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "china-country-garden-default",
+      "date": "2023-10-10",
+      "date_precision": "day",
+      "title": "Country Garden misses offshore bond payment",
+      "description": "Country Garden, previously China's largest developer by sales, confirmed it was unlikely to meet its offshore debt obligations after missing a $15.4 million coupon payment, marking its first offshore bond default.",
+      "category": "trigger",
+      "countries": [
+        "CHN"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "IMF People's Republic of China Article IV, 2024",
+          "url": "https://www.imf.org/en/Publications/CR/Issues/2024/08/02/Peoples-Republic-of-China-2024-Article-IV-Consultation-Press-Release-Staff-Report-552951",
+          "publisher": "International Monetary Fund"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "china-evergrande-winding-up",
+      "date": "2024-01-29",
+      "date_precision": "day",
+      "title": "Hong Kong court orders Evergrande winding-up",
+      "description": "The Hong Kong High Court granted a winding-up order against China Evergrande Group with liabilities of more than US$300bn. Enforcement in mainland China remained subject to bilateral cooperation uncertainty.",
+      "category": "collapse",
+      "countries": [
+        "CHN"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "IMF People's Republic of China Article IV, 2024",
+          "url": "https://www.imf.org/en/Publications/CR/Issues/2024/08/02/Peoples-Republic-of-China-2024-Article-IV-Consultation-Press-Release-Staff-Report-552951",
+          "publisher": "International Monetary Fund"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "china-longfor-ar2023",
+      "date": "2024-04-25",
+      "date_precision": "day",
+      "title": "Longfor publishes 2023 annual report \u2014 case of surviving private developer",
+      "description": "Longfor Group's 2023 annual report shows revenue of RMB 180.7bn and continued access to onshore bond markets, exemplifying the stratification of Chinese developers into state-backed survivors, selective private survivors and defaulted peers.",
+      "category": "current",
+      "countries": [
+        "CHN"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "medium",
+      "sources": [
+        {
+          "title": "Longfor Group 2023 Annual Report (HKEX)",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0425/2024042501028.pdf",
+          "publisher": "Hong Kong Exchanges and Clearing (HKEXnews)"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "china-stimulus-2024",
+      "date": "2024-09-24",
+      "date_precision": "day",
+      "title": "PBoC and NFRA unveil major support package",
+      "description": "A coordinated announcement by the PBoC, NFRA and CSRC combined RRR cuts, 7-day reverse-repo cuts, mortgage-rate reductions on existing loans, and a stock-market stabilisation facility. The property sector's response has been muted through 2025.",
+      "category": "intervention",
+      "countries": [
+        "CHN"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "PBoC Press Briefing, 24 September 2024",
+          "url": "http://www.pbc.gov.cn/en/3688110/3688172/4437084/5466914/index.html",
+          "publisher": "People's Bank of China"
+        }
+      ],
+      "verification": "needs_review"
+    }
+  ]
+}

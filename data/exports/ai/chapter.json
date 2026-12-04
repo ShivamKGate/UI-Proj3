@@ -1,0 +1,47 @@
+{
+  "chapter": "ai",
+  "generated_at": "2026-12-04T03:40:26Z",
+  "title": "The AI Investment Boom",
+  "subtitle": "2015\u2013present (investigation, not prediction)",
+  "period": {
+    "start": "2015-01-01",
+    "end": null
+  },
+  "intro": "ChatGPT crossed 100 million users in two months. NVIDIA passed $3 trillion in market capitalisation. Hyperscalers are committing more than a trillion dollars of capex. Whether that is a durable buildout or a bubble depends on cash flows yet unrealised \u2014 this chapter shows the evidence on both sides.",
+  "sections": [
+    {
+      "id": "formation",
+      "heading": "Deep learning emerges",
+      "chart": "ai_model_compute_over_time"
+    },
+    {
+      "id": "expansion",
+      "heading": "Chatbots and chips",
+      "chart": "nvda_revenue"
+    },
+    {
+      "id": "capex_boom",
+      "heading": "Hyperscaler capex explodes",
+      "chart": "hyperscaler_capex"
+    },
+    {
+      "id": "fcf_pressure",
+      "heading": "Where free cash flow is going",
+      "chart": "hyperscaler_fcf"
+    },
+    {
+      "id": "comparisons",
+      "heading": "How it rhymes \u2014 and how it does not",
+      "chart": "normalized_boom_comparison"
+    },
+    {
+      "id": "current",
+      "heading": "What we don't know yet",
+      "chart": "nvda_revenue"
+    }
+  ],
+  "caveats": [
+    "Private AI companies (OpenAI, Anthropic) are NOT represented in SEC data. Treat third-party valuation figures as reported, not audited.",
+    "No forecast or collapse event is present in this chapter. All events are historical."
+  ]
+}

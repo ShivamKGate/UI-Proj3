@@ -1,0 +1,93 @@
+{
+  "developers": [
+    {
+      "id": "evergrande",
+      "name": "China Evergrande Group",
+      "exchange": "HKEX",
+      "stock_code": "3333",
+      "chapter": "china_property",
+      "hkexnews_search_url": "https://www.hkexnews.hk/listedco/listconews/advancedsearch/search_active_main.aspx?LangCode=en&stock_code=3333",
+      "investor_relations": null
+    },
+    {
+      "id": "country_garden",
+      "name": "Country Garden Holdings",
+      "exchange": "HKEX",
+      "stock_code": "2007",
+      "chapter": "china_property",
+      "hkexnews_search_url": "https://www.hkexnews.hk/listedco/listconews/advancedsearch/search_active_main.aspx?LangCode=en&stock_code=2007",
+      "investor_relations": null
+    },
+    {
+      "id": "vanke_h",
+      "name": "China Vanke Co., Ltd. (H-shares)",
+      "exchange": "HKEX",
+      "stock_code": "2202",
+      "chapter": "china_property",
+      "hkexnews_search_url": "https://www.hkexnews.hk/listedco/listconews/advancedsearch/search_active_main.aspx?LangCode=en&stock_code=2202",
+      "investor_relations": null
+    },
+    {
+      "id": "sunac",
+      "name": "Sunac China Holdings",
+      "exchange": "HKEX",
+      "stock_code": "1918",
+      "chapter": "china_property",
+      "hkexnews_search_url": "https://www.hkexnews.hk/listedco/listconews/advancedsearch/search_active_main.aspx?LangCode=en&stock_code=1918",
+      "investor_relations": null
+    },
+    {
+      "id": "coli",
+      "name": "China Overseas Land & Investment",
+      "exchange": "HKEX",
+      "stock_code": "0688",
+      "chapter": "china_property",
+      "hkexnews_search_url": "https://www.hkexnews.hk/listedco/listconews/advancedsearch/search_active_main.aspx?LangCode=en&stock_code=0688",
+      "investor_relations": null
+    },
+    {
+      "id": "longfor",
+      "name": "Longfor Group Holdings",
+      "exchange": "HKEX",
+      "stock_code": "0960",
+      "chapter": "china_property",
+      "hkexnews_search_url": "https://www.hkexnews.hk/listedco/listconews/advancedsearch/search_active_main.aspx?LangCode=en&stock_code=0960",
+      "investor_relations": null
+    }
+  ],
+  "curated_documents": [
+    {
+      "developer": "evergrande",
+      "title": "Evergrande \u2014 Announcement regarding missed offshore bond interest payments (default)",
+      "doc_type": "default_notice",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1203/2021120300867.pdf",
+      "date": "2021-12-03",
+      "status": 200,
+      "size_bytes": 65117,
+      "verified_at": "2026-12-04T03:09:01Z"
+    },
+    {
+      "developer": "sunac",
+      "title": "Sunac \u2014 Announcement on offshore debt restructuring scheme meeting result",
+      "doc_type": "restructuring",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0920/2023092000470.pdf",
+      "date": "2023-09-20",
+      "status": 200,
+      "size_bytes": 90916,
+      "verified_at": "2026-12-04T03:09:02Z"
+    },
+    {
+      "developer": "longfor",
+      "title": "Longfor \u2014 2023 Annual Report",
+      "doc_type": "annual_report",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0425/2024042501028.pdf",
+      "date": "2024-04-25",
+      "status": 200,
+      "size_bytes": 55709,
+      "verified_at": "2026-12-04T03:09:03Z"
+    }
+  ],
+  "notes": [
+    "Chinese developer filings are hosted on HKEXnews under terms that discourage systematic redistribution. We therefore record primary-source URLs and verify reachability, but do not download the PDFs themselves. Reproduce with: curl -A '<User-Agent with contact>' -o <local>.pdf '<url>'"
+  ]
+}

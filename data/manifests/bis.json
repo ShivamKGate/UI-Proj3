@@ -1,0 +1,173 @@
+[
+  {
+    "source": "BIS Statistics SDMX API",
+    "series_or_id": "credit_gap",
+    "url": "https://stats.bis.org/api/v1/data/BIS,WS_CREDIT_GAP,1.0/all?format=csvfile",
+    "local_path": "raw/bis/credit_gap.csv",
+    "retrieved_at": "2026-12-04T03:03:09Z",
+    "description": "Credit-to-GDP gaps (residual-adjusted)",
+    "coverage_start": "1947-Q4",
+    "coverage_end": "2026-Q1",
+    "record_count": 24620,
+    "file_size_bytes": 1799575,
+    "units": null,
+    "frequency": null,
+    "license": "BIS \u2014 free for non-commercial use with attribution (https://www.bis.org/terms_conditions.htm).",
+    "sha256": "6123a5bd4cccd74bc56c5eaa48cd9935e868c53519e689d92b366e654487ace4",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing",
+        "china_property",
+        "ai"
+      ],
+      "dataflow": "WS_CREDIT_GAP"
+    }
+  },
+  {
+    "source": "BIS Statistics SDMX API",
+    "series_or_id": "residential_prices",
+    "url": "https://stats.bis.org/api/v1/data/BIS,WS_SPP,1.0/all?format=csvfile",
+    "local_path": "raw/bis/residential_prices.csv",
+    "retrieved_at": "2026-12-04T03:03:11Z",
+    "description": "Selected residential property prices (long series)",
+    "coverage_start": "1927-Q1",
+    "coverage_end": "2026-Q2",
+    "record_count": 35892,
+    "file_size_bytes": 2183168,
+    "units": null,
+    "frequency": null,
+    "license": "BIS \u2014 free for non-commercial use with attribution (https://www.bis.org/terms_conditions.htm).",
+    "sha256": "b6eaeeddd40ceb043115ad5a4730be608fa4a9be38f685da3439d48c5ab79edb",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing",
+        "china_property"
+      ],
+      "dataflow": "WS_SPP"
+    }
+  },
+  {
+    "source": "BIS Statistics SDMX API",
+    "series_or_id": "debt_service_ratio",
+    "url": "https://stats.bis.org/api/v1/data/BIS,WS_DSR,1.0/all?format=csvfile",
+    "local_path": "raw/bis/debt_service_ratio.csv",
+    "retrieved_at": "2026-12-04T03:03:13Z",
+    "description": "Debt service ratios for the private non-financial sector",
+    "coverage_start": "1999-Q1",
+    "coverage_end": "2026-Q1",
+    "record_count": 7182,
+    "file_size_bytes": 391891,
+    "units": null,
+    "frequency": null,
+    "license": "BIS \u2014 free for non-commercial use with attribution (https://www.bis.org/terms_conditions.htm).",
+    "sha256": "89f18bf4b72b83fa9f23b2f78993297b477ed36c2c818abf08eb2d4ff42a92c4",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing",
+        "china_property"
+      ],
+      "dataflow": "WS_DSR"
+    }
+  },
+  {
+    "source": "BIS Statistics SDMX API",
+    "series_or_id": "policy_rates",
+    "url": "https://stats.bis.org/api/v1/data/BIS,WS_CBPOL,1.0/all?format=csvfile",
+    "local_path": "raw/bis/policy_rates.csv",
+    "retrieved_at": "2026-12-04T03:03:37Z",
+    "description": "Central bank policy rates (daily/monthly)",
+    "coverage_start": "1945-01",
+    "coverage_end": "2026-12-01",
+    "record_count": 735659,
+    "file_size_bytes": 43990710,
+    "units": null,
+    "frequency": null,
+    "license": "BIS \u2014 free for non-commercial use with attribution (https://www.bis.org/terms_conditions.htm).",
+    "sha256": "7563e40a859faa1a2e86bfbfcf30f775bee7c85d8e5ff502c449672f6672f695",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "dotcom",
+        "housing",
+        "ai"
+      ],
+      "dataflow": "WS_CBPOL"
+    }
+  },
+  {
+    "source": "BIS Statistics SDMX API",
+    "series_or_id": "central_bank_total_assets",
+    "url": "https://stats.bis.org/api/v1/data/BIS,WS_CBTA,1.0/all?format=csvfile",
+    "local_path": "raw/bis/central_bank_total_assets.csv",
+    "retrieved_at": "2026-12-04T03:03:45Z",
+    "description": "Central bank total assets",
+    "coverage_start": "1668",
+    "coverage_end": "2026-Q3",
+    "record_count": 197902,
+    "file_size_bytes": 16880334,
+    "units": null,
+    "frequency": null,
+    "license": "BIS \u2014 free for non-commercial use with attribution (https://www.bis.org/terms_conditions.htm).",
+    "sha256": "f2b0ef13a5b5a076e0ea30b8a59ea4a8aa49b4e544b4351fda4211c776940ce6",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing",
+        "ai"
+      ],
+      "dataflow": "WS_CBTA"
+    }
+  },
+  {
+    "source": "BIS Statistics SDMX API",
+    "series_or_id": "global_liquidity",
+    "url": "https://stats.bis.org/api/v1/data/BIS,WS_GLI,1.0/all?format=csvfile",
+    "local_path": "raw/bis/global_liquidity.csv",
+    "retrieved_at": "2026-12-04T03:03:46Z",
+    "description": "Global liquidity indicators (international credit aggregates)",
+    "coverage_start": "1977-Q4",
+    "coverage_end": "2026-Q2",
+    "record_count": 24603,
+    "file_size_bytes": 1775297,
+    "units": null,
+    "frequency": null,
+    "license": "BIS \u2014 free for non-commercial use with attribution (https://www.bis.org/terms_conditions.htm).",
+    "sha256": "5e0e46073e17c2d21778fd4aff45cdae194e6540fb45da9c8f2a26ed488073a4",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing",
+        "ai"
+      ],
+      "dataflow": "WS_GLI"
+    }
+  },
+  {
+    "source": "BIS Statistics SDMX API",
+    "series_or_id": "total_credit",
+    "url": "https://stats.bis.org/api/v1/data/BIS,WS_TC,2.0/all?format=csvfile",
+    "local_path": "raw/bis/total_credit.csv",
+    "retrieved_at": "2026-12-04T03:04:21Z",
+    "description": "Total credit to the non-financial sector",
+    "coverage_start": "1940-Q2",
+    "coverage_end": "2026-Q1",
+    "record_count": 187266,
+    "file_size_bytes": 12424249,
+    "units": null,
+    "frequency": null,
+    "license": "BIS \u2014 free for non-commercial use with attribution (https://www.bis.org/terms_conditions.htm).",
+    "sha256": "f8ad975eb3ab92f2f439bf247b1874b7cefbcb1da19be032d633ce70cfcf064b",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing",
+        "china_property",
+        "ai"
+      ],
+      "dataflow": "WS_TC"
+    }
+  }
+]

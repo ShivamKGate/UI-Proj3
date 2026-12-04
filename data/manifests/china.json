@@ -1,0 +1,194 @@
+[
+  {
+    "source": "HKEXnews (reference only)",
+    "series_or_id": "search:evergrande",
+    "url": "https://www.hkexnews.hk/listedco/listconews/advancedsearch/search_active_main.aspx?LangCode=en&stock_code=3333",
+    "local_path": "",
+    "retrieved_at": "2026-12-04T03:09:01Z",
+    "description": "HKEXnews announcement search for China Evergrande Group (stock code 3333)",
+    "coverage_start": null,
+    "coverage_end": null,
+    "record_count": null,
+    "file_size_bytes": null,
+    "units": null,
+    "frequency": null,
+    "license": "HKEXnews \u2014 publicly accessible; redistribution restricted. URLs referenced only.",
+    "sha256": null,
+    "notes": "",
+    "extra": {
+      "chapter": "china_property",
+      "stock_code": "3333"
+    }
+  },
+  {
+    "source": "HKEXnews (reference only)",
+    "series_or_id": "search:country_garden",
+    "url": "https://www.hkexnews.hk/listedco/listconews/advancedsearch/search_active_main.aspx?LangCode=en&stock_code=2007",
+    "local_path": "",
+    "retrieved_at": "2026-12-04T03:09:01Z",
+    "description": "HKEXnews announcement search for Country Garden Holdings (stock code 2007)",
+    "coverage_start": null,
+    "coverage_end": null,
+    "record_count": null,
+    "file_size_bytes": null,
+    "units": null,
+    "frequency": null,
+    "license": "HKEXnews \u2014 publicly accessible; redistribution restricted. URLs referenced only.",
+    "sha256": null,
+    "notes": "",
+    "extra": {
+      "chapter": "china_property",
+      "stock_code": "2007"
+    }
+  },
+  {
+    "source": "HKEXnews (reference only)",
+    "series_or_id": "search:vanke_h",
+    "url": "https://www.hkexnews.hk/listedco/listconews/advancedsearch/search_active_main.aspx?LangCode=en&stock_code=2202",
+    "local_path": "",
+    "retrieved_at": "2026-12-04T03:09:01Z",
+    "description": "HKEXnews announcement search for China Vanke Co., Ltd. (H-shares) (stock code 2202)",
+    "coverage_start": null,
+    "coverage_end": null,
+    "record_count": null,
+    "file_size_bytes": null,
+    "units": null,
+    "frequency": null,
+    "license": "HKEXnews \u2014 publicly accessible; redistribution restricted. URLs referenced only.",
+    "sha256": null,
+    "notes": "",
+    "extra": {
+      "chapter": "china_property",
+      "stock_code": "2202"
+    }
+  },
+  {
+    "source": "HKEXnews (reference only)",
+    "series_or_id": "search:sunac",
+    "url": "https://www.hkexnews.hk/listedco/listconews/advancedsearch/search_active_main.aspx?LangCode=en&stock_code=1918",
+    "local_path": "",
+    "retrieved_at": "2026-12-04T03:09:01Z",
+    "description": "HKEXnews announcement search for Sunac China Holdings (stock code 1918)",
+    "coverage_start": null,
+    "coverage_end": null,
+    "record_count": null,
+    "file_size_bytes": null,
+    "units": null,
+    "frequency": null,
+    "license": "HKEXnews \u2014 publicly accessible; redistribution restricted. URLs referenced only.",
+    "sha256": null,
+    "notes": "",
+    "extra": {
+      "chapter": "china_property",
+      "stock_code": "1918"
+    }
+  },
+  {
+    "source": "HKEXnews (reference only)",
+    "series_or_id": "search:coli",
+    "url": "https://www.hkexnews.hk/listedco/listconews/advancedsearch/search_active_main.aspx?LangCode=en&stock_code=0688",
+    "local_path": "",
+    "retrieved_at": "2026-12-04T03:09:01Z",
+    "description": "HKEXnews announcement search for China Overseas Land & Investment (stock code 0688)",
+    "coverage_start": null,
+    "coverage_end": null,
+    "record_count": null,
+    "file_size_bytes": null,
+    "units": null,
+    "frequency": null,
+    "license": "HKEXnews \u2014 publicly accessible; redistribution restricted. URLs referenced only.",
+    "sha256": null,
+    "notes": "",
+    "extra": {
+      "chapter": "china_property",
+      "stock_code": "0688"
+    }
+  },
+  {
+    "source": "HKEXnews (reference only)",
+    "series_or_id": "search:longfor",
+    "url": "https://www.hkexnews.hk/listedco/listconews/advancedsearch/search_active_main.aspx?LangCode=en&stock_code=0960",
+    "local_path": "",
+    "retrieved_at": "2026-12-04T03:09:01Z",
+    "description": "HKEXnews announcement search for Longfor Group Holdings (stock code 0960)",
+    "coverage_start": null,
+    "coverage_end": null,
+    "record_count": null,
+    "file_size_bytes": null,
+    "units": null,
+    "frequency": null,
+    "license": "HKEXnews \u2014 publicly accessible; redistribution restricted. URLs referenced only.",
+    "sha256": null,
+    "notes": "",
+    "extra": {
+      "chapter": "china_property",
+      "stock_code": "0960"
+    }
+  },
+  {
+    "source": "HKEXnews (reference only)",
+    "series_or_id": "doc:evergrande:2021-12-03",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1203/2021120300867.pdf",
+    "local_path": "",
+    "retrieved_at": "2026-12-04T03:09:01Z",
+    "description": "Evergrande \u2014 Announcement regarding missed offshore bond interest payments (default)",
+    "coverage_start": null,
+    "coverage_end": null,
+    "record_count": null,
+    "file_size_bytes": 65117,
+    "units": null,
+    "frequency": null,
+    "license": "HKEXnews \u2014 publicly accessible; redistribution restricted. URL referenced only.",
+    "sha256": null,
+    "notes": "",
+    "extra": {
+      "doc_type": "default_notice",
+      "status": 200,
+      "developer": "evergrande"
+    }
+  },
+  {
+    "source": "HKEXnews (reference only)",
+    "series_or_id": "doc:sunac:2023-09-20",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0920/2023092000470.pdf",
+    "local_path": "",
+    "retrieved_at": "2026-12-04T03:09:02Z",
+    "description": "Sunac \u2014 Announcement on offshore debt restructuring scheme meeting result",
+    "coverage_start": null,
+    "coverage_end": null,
+    "record_count": null,
+    "file_size_bytes": 90916,
+    "units": null,
+    "frequency": null,
+    "license": "HKEXnews \u2014 publicly accessible; redistribution restricted. URL referenced only.",
+    "sha256": null,
+    "notes": "",
+    "extra": {
+      "doc_type": "restructuring",
+      "status": 200,
+      "developer": "sunac"
+    }
+  },
+  {
+    "source": "HKEXnews (reference only)",
+    "series_or_id": "doc:longfor:2024-04-25",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0425/2024042501028.pdf",
+    "local_path": "",
+    "retrieved_at": "2026-12-04T03:09:03Z",
+    "description": "Longfor \u2014 2023 Annual Report",
+    "coverage_start": null,
+    "coverage_end": null,
+    "record_count": null,
+    "file_size_bytes": 55709,
+    "units": null,
+    "frequency": null,
+    "license": "HKEXnews \u2014 publicly accessible; redistribution restricted. URL referenced only.",
+    "sha256": null,
+    "notes": "",
+    "extra": {
+      "doc_type": "annual_report",
+      "status": 200,
+      "developer": "longfor"
+    }
+  }
+]

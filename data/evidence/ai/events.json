@@ -1,0 +1,374 @@
+{
+  "chapter": "ai",
+  "generated_at": "2026-12-04T03:17:58Z",
+  "event_count": 15,
+  "events": [
+    {
+      "id": "ai-alexnet",
+      "date": "2012-09-30",
+      "date_precision": "day",
+      "title": "AlexNet wins ImageNet, igniting the deep-learning era",
+      "description": "Alex Krizhevsky, Ilya Sutskever and Geoffrey Hinton's convolutional network ('AlexNet') cut ImageNet top-5 error from 26% to 15.3%, catalysing the GPU-trained deep-learning wave.",
+      "category": "formation",
+      "countries": [
+        "USA",
+        "CAN"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "Krizhevsky, Sutskever, Hinton \u2014 ImageNet Classification with Deep CNNs (NeurIPS 2012)",
+          "url": "https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+          "publisher": "Conference on Neural Information Processing Systems"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "ai-deepmind-acq",
+      "date": "2014-01-26",
+      "date_precision": "day",
+      "title": "Google acquires DeepMind for ~$500M",
+      "description": "Google (now Alphabet) acquired DeepMind Technologies, a London AI research lab, solidifying the migration of elite AI research talent into hyperscale cloud providers.",
+      "category": "expansion",
+      "countries": [
+        "USA",
+        "GBR"
+      ],
+      "companies": [
+        "GOOGL"
+      ],
+      "related_indicators": [],
+      "significance": "medium",
+      "sources": [
+        {
+          "title": "Alphabet Inc. Form 10-K FY2014 \u2014 subsequent events disclosure",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001652044&type=10-K&dateb=&owner=include&count=40",
+          "publisher": "U.S. Securities and Exchange Commission"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "ai-openai-founded",
+      "date": "2015-12-11",
+      "date_precision": "day",
+      "title": "OpenAI announced with $1B pledged funding",
+      "description": "OpenAI was announced as a non-profit AI research organisation with up to $1bn pledged by Sam Altman, Elon Musk, Reid Hoffman and others. It later transitioned to a capped-profit structure.",
+      "category": "formation",
+      "countries": [
+        "USA"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "medium",
+      "sources": [
+        {
+          "title": "OpenAI announcement, December 11, 2015",
+          "url": "https://openai.com/blog/introducing-openai",
+          "publisher": "OpenAI"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "ai-alphago-sedol",
+      "date": "2016-03-15",
+      "date_precision": "day",
+      "title": "AlphaGo defeats Lee Sedol 4\u20131",
+      "description": "DeepMind's AlphaGo defeated Lee Sedol, one of the strongest Go players of the 21st century, in a five-game match in Seoul. The result demonstrated reinforcement learning at strategic depth previously thought beyond reach.",
+      "category": "formation",
+      "countries": [
+        "GBR",
+        "KOR"
+      ],
+      "companies": [
+        "GOOGL"
+      ],
+      "related_indicators": [],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "DeepMind \u2014 AlphaGo at the Google DeepMind Challenge Match",
+          "url": "https://deepmind.google/research/breakthroughs/alphago/",
+          "publisher": "Google DeepMind"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "ai-transformer",
+      "date": "2017-06-12",
+      "date_precision": "day",
+      "title": "'Attention Is All You Need' \u2014 Transformer architecture",
+      "description": "Google Brain and University of Toronto researchers published the Transformer architecture, replacing recurrence with self-attention. Every subsequent frontier LLM derives from this architecture.",
+      "category": "formation",
+      "countries": [
+        "USA",
+        "CAN"
+      ],
+      "companies": [
+        "GOOGL"
+      ],
+      "related_indicators": [],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "Vaswani et al. \u2014 Attention Is All You Need (arXiv 1706.03762)",
+          "url": "https://arxiv.org/abs/1706.03762",
+          "publisher": "arXiv"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "ai-gpt3",
+      "date": "2020-05-28",
+      "date_precision": "day",
+      "title": "GPT-3 released by OpenAI",
+      "description": "OpenAI published GPT-3, a 175B-parameter autoregressive language model, demonstrating few-shot learning across benchmarks. Commercial access via API opened a wave of downstream developers.",
+      "category": "expansion",
+      "countries": [
+        "USA"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "Brown et al. \u2014 Language Models are Few-Shot Learners (arXiv 2005.14165)",
+          "url": "https://arxiv.org/abs/2005.14165",
+          "publisher": "arXiv"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "ai-chatgpt-launch",
+      "date": "2022-11-30",
+      "date_precision": "day",
+      "title": "ChatGPT launched to the public",
+      "description": "OpenAI released ChatGPT as a free research preview on 30 November 2022. It reached 100 million monthly users by January 2023, the fastest consumer-product adoption to that date.",
+      "category": "expansion",
+      "countries": [
+        "USA"
+      ],
+      "companies": [],
+      "related_indicators": [
+        "NVDA"
+      ],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "OpenAI \u2014 Introducing ChatGPT",
+          "url": "https://openai.com/index/chatgpt/",
+          "publisher": "OpenAI"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "ai-msft-openai-10b",
+      "date": "2023-01-23",
+      "date_precision": "day",
+      "title": "Microsoft announces multi-year, multi-billion investment in OpenAI",
+      "description": "Microsoft announced the third phase of its OpenAI partnership \u2014 widely reported at $10bn across cash and committed Azure compute. Subsequent Microsoft 10-K filings disclose purchase obligations tied to AI infrastructure.",
+      "category": "expansion",
+      "countries": [
+        "USA"
+      ],
+      "companies": [
+        "MSFT"
+      ],
+      "related_indicators": [],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "Microsoft news release, January 23, 2023",
+          "url": "https://news.microsoft.com/2023/01/23/microsoftandopenaiextendpartnership/",
+          "publisher": "Microsoft Corporation"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "ai-nvda-1t",
+      "date": "2023-05-30",
+      "date_precision": "day",
+      "title": "NVIDIA briefly joins the $1 trillion market-cap club",
+      "description": "NVIDIA's market capitalisation crossed $1 trillion on 30 May 2023, days after its FY24-Q1 earnings guided revenue well above consensus, driven by data-centre demand.",
+      "category": "expansion",
+      "countries": [
+        "USA"
+      ],
+      "companies": [
+        "NVDA"
+      ],
+      "related_indicators": [
+        "NASDAQCOM"
+      ],
+      "significance": "medium",
+      "sources": [
+        {
+          "title": "NVIDIA Form 10-Q Q1 FY24",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-Q&dateb=&owner=include&count=40",
+          "publisher": "U.S. Securities and Exchange Commission"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "ai-us-ea-chip-controls",
+      "date": "2023-10-17",
+      "date_precision": "day",
+      "title": "US tightens export controls on advanced AI chips",
+      "description": "The Bureau of Industry and Security expanded the October 2022 rule, restricting export to China of advanced computing items based on performance-density thresholds. NVIDIA's China-specific A800/H800 derivatives were effectively curtailed.",
+      "category": "intervention",
+      "countries": [
+        "USA",
+        "CHN"
+      ],
+      "companies": [
+        "NVDA",
+        "AMD"
+      ],
+      "related_indicators": [],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "BIS Interim Final Rule \u2014 Advanced Computing/Supercomputing Rules, October 2023",
+          "url": "https://www.bis.gov/press-release/commerce-strengthens-restrictions-advanced-computing-semiconductors-advanced",
+          "publisher": "U.S. Bureau of Industry and Security"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "ai-eu-ai-act",
+      "date": "2024-03-13",
+      "date_precision": "day",
+      "title": "European Parliament passes the AI Act",
+      "description": "The European Parliament approved Regulation (EU) 2024/1689 \u2014 the AI Act \u2014 establishing risk-tiered obligations for AI systems and transparency rules for general-purpose models.",
+      "category": "intervention",
+      "countries": [
+        "EUR"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "medium",
+      "sources": [
+        {
+          "title": "Regulation (EU) 2024/1689 \u2014 Artificial Intelligence Act",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+          "publisher": "European Union"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "ai-nvda-3t",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "title": "NVIDIA briefly most valuable listed company",
+      "description": "NVIDIA briefly overtook Microsoft to become the world's most valuable listed company at a market capitalisation above $3.3 trillion \u2014 a position it did not hold for long but which highlights the concentration of AI-boom gains.",
+      "category": "expansion",
+      "countries": [
+        "USA"
+      ],
+      "companies": [
+        "NVDA"
+      ],
+      "related_indicators": [
+        "NASDAQCOM"
+      ],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "NVIDIA Form 10-Q Q1 FY25",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-Q&dateb=&owner=include&count=40",
+          "publisher": "U.S. Securities and Exchange Commission"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "ai-deepseek-r1",
+      "date": "2025-01-20",
+      "date_precision": "day",
+      "title": "DeepSeek-R1 release shakes capex consensus",
+      "description": "DeepSeek released R1, a reasoning model trained at a reported fraction of frontier US lab spend. The announcement triggered a $500bn+ single-day drawdown in US AI-exposed market cap and intensified scrutiny of hyperscaler capex payback.",
+      "category": "warning",
+      "countries": [
+        "CHN",
+        "USA"
+      ],
+      "companies": [
+        "NVDA"
+      ],
+      "related_indicators": [
+        "NASDAQCOM"
+      ],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "DeepSeek-R1 technical report",
+          "url": "https://arxiv.org/abs/2501.12948",
+          "publisher": "arXiv"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "ai-stargate",
+      "date": "2025-01-21",
+      "date_precision": "day",
+      "title": "'Stargate' $500bn AI infrastructure joint venture announced",
+      "description": "OpenAI, SoftBank, Oracle and MGX announced the 'Stargate' JV with an initial $100bn and a stated $500bn investment plan for US AI infrastructure over four years.",
+      "category": "expansion",
+      "countries": [
+        "USA",
+        "JPN",
+        "ARE"
+      ],
+      "companies": [
+        "ORCL"
+      ],
+      "related_indicators": [],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "OpenAI \u2014 Announcing The Stargate Project",
+          "url": "https://openai.com/index/announcing-the-stargate-project/",
+          "publisher": "OpenAI"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "ai-customer-concentration-disclosure",
+      "date": "2025-02-26",
+      "date_precision": "day",
+      "title": "NVIDIA 10-K discloses rising customer concentration",
+      "description": "NVIDIA's FY25 10-K disclosed that two indirect customers each accounted for more than 10% of revenue, and that direct Customer A accounted for 12%. The disclosure has been cited as a sign of increasing concentration risk across the AI supply chain.",
+      "category": "warning",
+      "countries": [
+        "USA"
+      ],
+      "companies": [
+        "NVDA"
+      ],
+      "related_indicators": [],
+      "significance": "medium",
+      "sources": [
+        {
+          "title": "NVIDIA Form 10-K FY25 (SEC EDGAR)",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K&dateb=&owner=include&count=40",
+          "publisher": "U.S. Securities and Exchange Commission"
+        }
+      ],
+      "verification": "verified"
+    }
+  ]
+}

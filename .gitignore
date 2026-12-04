@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# Caches / temp
+.cache/
+*.log
+*.tmp
+.DS_Store
+.ipynb_checkpoints/
+
+# Credentials / secrets
+.env
+.env.*
+*.key
+credentials*.json
+secrets*.json
+
+# Large raw data — collection outputs should be reproducible rather than tracked
+data/raw/**
+data/processed/**/*.duckdb
+data/processed/**/*.duckdb.wal
+data/.cache/
+!data/raw/.gitkeep
+
+# Keep manifests and small processed parquet when reasonable
+!data/processed/**/*.parquet
+!data/processed/.gitkeep
+
+# PDFs are heavy — selected primary documents can be referenced by URL rather than committed
+*.pdf
+!docs/**/*.pdf
+
+# Build / editor
+dist/
+build/
+.idea/
+.vscode/
+node_modules/
+
+# OS
+Thumbs.db

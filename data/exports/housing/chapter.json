@@ -1,0 +1,46 @@
+{
+  "chapter": "housing",
+  "generated_at": "2026-12-04T03:40:26Z",
+  "title": "The Global Housing Crisis",
+  "subtitle": "2000\u20132012",
+  "period": {
+    "start": "2000-01-01",
+    "end": "2012-12-31"
+  },
+  "intro": "A decade-long housing expansion met a derivative-powered financial system and detonated in September 2008. US home prices fell 27% from their 2006 peak; the bill for taxpayer interventions was counted in trillions.",
+  "sections": [
+    {
+      "id": "formation",
+      "heading": "Cheap money, long memory",
+      "chart": "fed_funds_and_mortgage"
+    },
+    {
+      "id": "expansion",
+      "heading": "Houses as collateral",
+      "chart": "case_shiller_index"
+    },
+    {
+      "id": "warning",
+      "heading": "Delinquencies rising",
+      "chart": "mortgage_delinquencies"
+    },
+    {
+      "id": "collapse",
+      "heading": "Lehman weekend",
+      "chart": "bank_leverage_pre_crisis"
+    },
+    {
+      "id": "intervention",
+      "heading": "Zero-bound and TARP",
+      "chart": "fed_balance_sheet"
+    },
+    {
+      "id": "recovery",
+      "heading": "Measured in pp",
+      "chart": "gdp_unemployment_change"
+    }
+  ],
+  "caveats": [
+    "BAMLH0A0HYM2 is restricted to recent history on the free FRED endpoint; use the FCIC report for pre-2024 credit-spread context."
+  ]
+}

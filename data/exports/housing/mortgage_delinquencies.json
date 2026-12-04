@@ -1,0 +1,748 @@
+{
+  "chart_id": "mortgage_delinquencies",
+  "chapter": "housing",
+  "title": "Delinquency rate on single-family residential mortgages",
+  "description": "Delinquency Rate on Single-Family Residential Mortgages",
+  "type": "line",
+  "x_axis": {
+    "name": "date",
+    "unit": "date",
+    "type": "temporal"
+  },
+  "y_axis": {
+    "name": "value",
+    "unit": "Percent",
+    "type": "quantitative"
+  },
+  "frequency": "Q",
+  "series": [
+    {
+      "id": "DRSFRMACBS",
+      "label": "Delinquency Rate on Single-Family Residential Mortgages",
+      "unit": "Percent"
+    }
+  ],
+  "observations": [
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1991-01-01",
+      "y": 3.1
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1991-04-01",
+      "y": 3.17
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1991-07-01",
+      "y": 3.22
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1991-10-01",
+      "y": 3.28
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1992-01-01",
+      "y": 3.13
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1992-04-01",
+      "y": 3.06
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1992-07-01",
+      "y": 2.89
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1992-10-01",
+      "y": 2.79
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1993-01-01",
+      "y": 2.78
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1993-04-01",
+      "y": 2.67
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1993-07-01",
+      "y": 2.59
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1993-10-01",
+      "y": 2.44
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1994-01-01",
+      "y": 2.39
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1994-04-01",
+      "y": 2.26
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1994-07-01",
+      "y": 2.16
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1994-10-01",
+      "y": 2.05
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1995-01-01",
+      "y": 2.08
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1995-04-01",
+      "y": 2.12
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1995-07-01",
+      "y": 2.16
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1995-10-01",
+      "y": 2.17
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1996-01-01",
+      "y": 2.18
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1996-04-01",
+      "y": 2.26
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1996-07-01",
+      "y": 2.24
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1996-10-01",
+      "y": 2.33
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1997-01-01",
+      "y": 2.3
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1997-04-01",
+      "y": 2.28
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1997-07-01",
+      "y": 2.25
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1997-10-01",
+      "y": 2.21
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1998-01-01",
+      "y": 2.2
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1998-04-01",
+      "y": 2.13
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1998-07-01",
+      "y": 2.1
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1998-10-01",
+      "y": 2.03
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1999-01-01",
+      "y": 1.94
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1999-04-01",
+      "y": 1.88
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1999-07-01",
+      "y": 2.15
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "1999-10-01",
+      "y": 1.99
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2000-01-01",
+      "y": 1.95
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2000-04-01",
+      "y": 1.98
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2000-07-01",
+      "y": 2.09
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2000-10-01",
+      "y": 2.22
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2001-01-01",
+      "y": 2.35
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2001-04-01",
+      "y": 2.41
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2001-07-01",
+      "y": 2.19
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2001-10-01",
+      "y": 2.26
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2002-01-01",
+      "y": 2.24
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2002-04-01",
+      "y": 2.16
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2002-07-01",
+      "y": 2.1
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2002-10-01",
+      "y": 1.99
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2003-01-01",
+      "y": 1.98
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2003-04-01",
+      "y": 1.83
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2003-07-01",
+      "y": 1.73
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2003-10-01",
+      "y": 1.77
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2004-01-01",
+      "y": 1.64
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2004-04-01",
+      "y": 1.6
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2004-07-01",
+      "y": 1.56
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2004-10-01",
+      "y": 1.41
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2005-01-01",
+      "y": 1.42
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2005-04-01",
+      "y": 1.55
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2005-07-01",
+      "y": 1.59
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2005-10-01",
+      "y": 1.64
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2006-01-01",
+      "y": 1.61
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2006-04-01",
+      "y": 1.62
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2006-07-01",
+      "y": 1.74
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2006-10-01",
+      "y": 1.92
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2007-01-01",
+      "y": 2.08
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2007-04-01",
+      "y": 2.29
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2007-07-01",
+      "y": 2.71
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2007-10-01",
+      "y": 3.1
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2008-01-01",
+      "y": 3.68
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2008-04-01",
+      "y": 4.37
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2008-07-01",
+      "y": 5.26
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2008-10-01",
+      "y": 6.6
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2009-01-01",
+      "y": 7.99
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2009-04-01",
+      "y": 8.58
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2009-07-01",
+      "y": 9.49
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2009-10-01",
+      "y": 10.41
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2010-01-01",
+      "y": 11.48
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2010-04-01",
+      "y": 11.08
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2010-07-01",
+      "y": 10.65
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2010-10-01",
+      "y": 10.33
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2011-01-01",
+      "y": 10.37
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2011-04-01",
+      "y": 10.55
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2011-07-01",
+      "y": 10.49
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2011-10-01",
+      "y": 10.25
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2012-01-01",
+      "y": 10.33
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2012-04-01",
+      "y": 10.45
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2012-07-01",
+      "y": 10.47
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2012-10-01",
+      "y": 10.03
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2013-01-01",
+      "y": 9.73
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2013-04-01",
+      "y": 9.31
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2013-07-01",
+      "y": 8.65
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2013-10-01",
+      "y": 8.29
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2014-01-01",
+      "y": 7.78
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2014-04-01",
+      "y": 7.42
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2014-07-01",
+      "y": 7.04
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2014-10-01",
+      "y": 6.53
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2015-01-01",
+      "y": 6.22
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2015-04-01",
+      "y": 5.81
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2015-07-01",
+      "y": 5.41
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2015-10-01",
+      "y": 5.12
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2016-01-01",
+      "y": 4.78
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2016-04-01",
+      "y": 4.58
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2016-07-01",
+      "y": 4.38
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2016-10-01",
+      "y": 4.14
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2017-01-01",
+      "y": 3.91
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2017-04-01",
+      "y": 3.68
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2017-07-01",
+      "y": 3.64
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2017-10-01",
+      "y": 3.57
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2018-01-01",
+      "y": 3.48
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2018-04-01",
+      "y": 3.22
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2018-07-01",
+      "y": 2.99
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2018-10-01",
+      "y": 2.83
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2019-01-01",
+      "y": 2.69
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2019-04-01",
+      "y": 2.6
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2019-07-01",
+      "y": 2.44
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2019-10-01",
+      "y": 2.34
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2020-01-01",
+      "y": 2.35
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2020-04-01",
+      "y": 2.54
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2020-07-01",
+      "y": 2.84
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2020-10-01",
+      "y": 2.75
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2021-01-01",
+      "y": 2.67
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2021-04-01",
+      "y": 2.47
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2021-07-01",
+      "y": 2.3
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2021-10-01",
+      "y": 2.29
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2022-01-01",
+      "y": 2.09
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2022-04-01",
+      "y": 1.95
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2022-07-01",
+      "y": 1.85
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2022-10-01",
+      "y": 1.79
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2023-01-01",
+      "y": 1.74
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2023-04-01",
+      "y": 1.72
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2023-07-01",
+      "y": 1.73
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2023-10-01",
+      "y": 1.7
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2024-01-01",
+      "y": 1.7
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2024-04-01",
+      "y": 1.72
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2024-07-01",
+      "y": 1.74
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2024-10-01",
+      "y": 1.78
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2025-01-01",
+      "y": 1.77
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2025-04-01",
+      "y": 1.78
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2025-07-01",
+      "y": 1.79
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2025-10-01",
+      "y": 1.8
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2026-01-01",
+      "y": 1.88
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2026-04-01",
+      "y": 1.85
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "x": "2026-07-01",
+      "y": 1.81
+    }
+  ],
+  "missing_values": 0,
+  "sources": [
+    "fred"
+  ],
+  "methodology": "Direct download from the public FRED fredgraph CSV endpoint with no transformations.",
+  "last_updated": "2026-12-04T03:40:26Z"
+}

@@ -1,0 +1,420 @@
+{
+  "chapter": "housing",
+  "generated_at": "2026-12-04T03:40:26Z",
+  "event_count": 17,
+  "events": [
+    {
+      "id": "housing-fed-1pc",
+      "date": "2003-06-25",
+      "date_precision": "day",
+      "title": "Fed cuts funds rate to 1.00% (bridge from dot-com)",
+      "description": "Low policy rates supported a sustained period of cheap mortgage credit, with the 30-year fixed-rate mortgage averaging 5.23% that month, the lowest at that time since 1965.",
+      "category": "formation",
+      "countries": [
+        "USA"
+      ],
+      "companies": [],
+      "related_indicators": [
+        "FEDFUNDS",
+        "MORTGAGE30US"
+      ],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "FOMC statement, June 25, 2003",
+          "url": "https://www.federalreserve.gov/boarddocs/press/monetary/2003/20030625/default.htm",
+          "publisher": "Federal Reserve"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "housing-fannie-restatement",
+      "date": "2004-09-22",
+      "date_precision": "day",
+      "title": "OFHEO finds pervasive accounting failures at Fannie Mae",
+      "description": "The Office of Federal Housing Enterprise Oversight issued a special report concluding Fannie Mae had used accounting practices that did not conform to GAAP to smooth earnings. CEO Franklin Raines later resigned.",
+      "category": "warning",
+      "countries": [
+        "USA"
+      ],
+      "companies": [
+        "FNMA"
+      ],
+      "related_indicators": [],
+      "significance": "medium",
+      "sources": [
+        {
+          "title": "OFHEO Report of the Special Examination of Fannie Mae",
+          "url": "https://www.fhfa.gov/sites/default/files/documents/FNM-SPECIALEXAM.pdf",
+          "publisher": "Office of Federal Housing Enterprise Oversight (FHFA predecessor)"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "housing-case-shiller-peak",
+      "date": "2006-07-01",
+      "date_precision": "month",
+      "title": "US national home price index peaks",
+      "description": "The S&P/Case-Shiller US National Home Price Index reached its pre-crisis peak in Q2 2006 at an index value near 184.6 (NSA). Measured from January 2000 that was a cumulative rise of 84.6%.",
+      "category": "collapse",
+      "countries": [
+        "USA"
+      ],
+      "companies": [],
+      "related_indicators": [
+        "CSUSHPINSA"
+      ],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "S&P/Case-Shiller US National Home Price Index (CSUSHPINSA)",
+          "url": "https://fred.stlouisfed.org/series/CSUSHPINSA",
+          "publisher": "FRED, Federal Reserve Bank of St. Louis"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "housing-hsbc-warning",
+      "date": "2007-02-07",
+      "date_precision": "day",
+      "title": "HSBC warns on US subprime losses",
+      "description": "HSBC Holdings pre-announced a $10.6 billion loan-impairment charge on its US Household International (subprime) book, becoming the first major global bank to flag the subprime deterioration.",
+      "category": "warning",
+      "countries": [
+        "USA",
+        "GBR"
+      ],
+      "companies": [],
+      "related_indicators": [
+        "DRSFRMACBS"
+      ],
+      "significance": "medium",
+      "sources": [
+        {
+          "title": "HSBC Trading Update, 7 February 2007",
+          "url": "https://www.hsbc.com/news-and-views/news/media-releases/2007/pre-close-trading-update",
+          "publisher": "HSBC Holdings plc"
+        }
+      ],
+      "verification": "needs_review",
+      "notes": "HSBC's historical IR page may have moved; the announcement is referenced in the FCIC Report, Chapter 11."
+    },
+    {
+      "id": "housing-bear-hedge-funds",
+      "date": "2007-07-17",
+      "date_precision": "day",
+      "title": "Two Bear Stearns credit hedge funds collapse",
+      "description": "Bear Stearns told investors that its High-Grade Structured Credit Strategies Enhanced Leverage Fund had lost essentially all value and its sister fund more than 90% \u2014 the first major US subprime-driven fund failures.",
+      "category": "warning",
+      "countries": [
+        "USA"
+      ],
+      "companies": [
+        "BSC"
+      ],
+      "related_indicators": [
+        "BAMLH0A0HYM2"
+      ],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "The Financial Crisis Inquiry Report (FCIC), pp. 240\u2013241",
+          "url": "https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf",
+          "publisher": "Financial Crisis Inquiry Commission"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "housing-bnp-suspend",
+      "date": "2007-08-09",
+      "date_precision": "day",
+      "title": "BNP Paribas freezes three funds; interbank funding stress",
+      "description": "BNP Paribas suspended redemptions on three money-market funds citing the 'complete evaporation of liquidity' in parts of the US securitisation market, prompting ECB and Fed emergency liquidity operations.",
+      "category": "transmission",
+      "countries": [
+        "FRA",
+        "USA",
+        "EMU"
+      ],
+      "companies": [],
+      "related_indicators": [
+        "BAMLH0A0HYM2"
+      ],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "The Financial Crisis Inquiry Report (FCIC), Chapter 13",
+          "url": "https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf",
+          "publisher": "Financial Crisis Inquiry Commission"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "housing-northern-rock",
+      "date": "2007-09-14",
+      "date_precision": "day",
+      "title": "Northern Rock bank run",
+      "description": "The first run on a British bank in more than a century queued outside Northern Rock branches after the BoE announced emergency liquidity support. The government nationalised the bank on 22 February 2008.",
+      "category": "transmission",
+      "countries": [
+        "GBR"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "medium",
+      "sources": [
+        {
+          "title": "HM Treasury \u2014 Northern Rock review",
+          "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/238552/nao_northern_rock.pdf",
+          "publisher": "National Audit Office (UK)"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "housing-bear-stearns-rescue",
+      "date": "2008-03-16",
+      "date_precision": "day",
+      "title": "Bear Stearns rescued by JPMorgan with Fed backing",
+      "description": "The Federal Reserve Bank of New York extended a $29 billion non-recourse loan via Maiden Lane LLC to facilitate JPMorgan's acquisition of Bear Stearns at $2/share (later $10).",
+      "category": "intervention",
+      "countries": [
+        "USA"
+      ],
+      "companies": [
+        "BSC"
+      ],
+      "related_indicators": [],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "Federal Reserve Bank of New York \u2014 Maiden Lane LLC disclosure",
+          "url": "https://www.newyorkfed.org/markets/maidenlane.html",
+          "publisher": "Federal Reserve Bank of New York"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "housing-indymac",
+      "date": "2008-07-11",
+      "date_precision": "day",
+      "title": "IndyMac Bancorp seized by FDIC",
+      "description": "IndyMac became the fourth-largest US bank failure to that date with ~$32 billion in assets. OTS cited a bank run after Senator Charles Schumer's public liquidity warning.",
+      "category": "collapse",
+      "countries": [
+        "USA"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "medium",
+      "sources": [
+        {
+          "title": "FDIC Failed Bank List \u2014 IndyMac Bank F.S.B.",
+          "url": "https://www.fdic.gov/bank/individual/failed/IndyMac.html",
+          "publisher": "Federal Deposit Insurance Corporation"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "housing-gse-conservatorship",
+      "date": "2008-09-07",
+      "date_precision": "day",
+      "title": "Fannie Mae and Freddie Mac placed into FHFA conservatorship",
+      "description": "The Treasury committed up to $100 billion of preferred-stock purchases per GSE (later raised to $200B each). Senior preferred stock purchase agreements remain in force.",
+      "category": "intervention",
+      "countries": [
+        "USA"
+      ],
+      "companies": [
+        "FNMA",
+        "FMCC"
+      ],
+      "related_indicators": [],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "FHFA \u2014 Statement on Conservatorship of Fannie Mae and Freddie Mac",
+          "url": "https://www.fhfa.gov/news/news-release/fhfa-director-lockhart-announces-decision-to-place-fannie-mae-and-freddie",
+          "publisher": "Federal Housing Finance Agency"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "housing-lehman-bankruptcy",
+      "date": "2008-09-15",
+      "date_precision": "day",
+      "title": "Lehman Brothers files for Chapter 11 bankruptcy",
+      "description": "Lehman Brothers Holdings filed for Chapter 11 protection in the Southern District of New York with $639 billion in assets \u2014 the largest US bankruptcy by assets in history. Money-market fund Reserve Primary 'broke the buck' the next day.",
+      "category": "trigger",
+      "countries": [
+        "USA"
+      ],
+      "companies": [
+        "LEH"
+      ],
+      "related_indicators": [
+        "VIXCLS",
+        "BAMLH0A0HYM2"
+      ],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "Lehman Brothers Holdings Inc. \u2014 Chapter 11 petition (SDNY Case 08-13555)",
+          "url": "https://www.sec.gov/Archives/edgar/data/806085/000110465908059836/a08-22764_28k.htm",
+          "publisher": "U.S. Securities and Exchange Commission"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "housing-aig-rescue",
+      "date": "2008-09-16",
+      "date_precision": "day",
+      "title": "Federal Reserve extends $85B lifeline to AIG",
+      "description": "The Fed authorised an $85 billion secured credit facility to American International Group in exchange for 79.9% equity warrants, averting the failure of AIG's Financial Products derivatives book.",
+      "category": "intervention",
+      "countries": [
+        "USA"
+      ],
+      "companies": [
+        "AIG"
+      ],
+      "related_indicators": [],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "Federal Reserve press release \u2014 authorisation of AIG facility",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20080916a.htm",
+          "publisher": "Federal Reserve"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "housing-tarp",
+      "date": "2008-10-03",
+      "date_precision": "day",
+      "title": "TARP signed into law ($700B authorised)",
+      "description": "President Bush signed the Emergency Economic Stabilization Act, creating the Troubled Asset Relief Program (TARP). Capital Purchase Program commitments ultimately totaled $204.9B across 707 institutions.",
+      "category": "intervention",
+      "countries": [
+        "USA"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "U.S. Treasury TARP Programs",
+          "url": "https://home.treasury.gov/data/troubled-assets-relief-program",
+          "publisher": "U.S. Department of the Treasury"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "housing-zirp",
+      "date": "2008-12-16",
+      "date_precision": "day",
+      "title": "Fed cuts funds rate to 0\u20130.25% and signals QE",
+      "description": "The FOMC set the first zero-bound policy stance in US history and committed to large-scale asset purchases. The zero policy rate persisted until December 2015.",
+      "category": "intervention",
+      "countries": [
+        "USA"
+      ],
+      "companies": [],
+      "related_indicators": [
+        "FEDFUNDS",
+        "WALCL"
+      ],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "FOMC statement, December 16, 2008",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20081216b.htm",
+          "publisher": "Federal Reserve"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "housing-arra",
+      "date": "2009-02-17",
+      "date_precision": "day",
+      "title": "American Recovery and Reinvestment Act signed ($787B)",
+      "description": "President Obama signed ARRA, combining roughly $288B of tax cuts and $499B of spending. The CBO later estimated real GDP was 1.4\u20133.8% higher in 2010 than it would have been without ARRA.",
+      "category": "intervention",
+      "countries": [
+        "USA"
+      ],
+      "companies": [],
+      "related_indicators": [
+        "GDPC1",
+        "UNRATE"
+      ],
+      "significance": "medium",
+      "sources": [
+        {
+          "title": "CBO \u2014 Estimated Impact of ARRA on Employment and Economic Output",
+          "url": "https://www.cbo.gov/publication/44953",
+          "publisher": "Congressional Budget Office"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "housing-dodd-frank",
+      "date": "2010-07-21",
+      "date_precision": "day",
+      "title": "Dodd-Frank Wall Street Reform Act signed",
+      "description": "Dodd-Frank created the Financial Stability Oversight Council, the Consumer Financial Protection Bureau, the Volcker Rule, orderly-liquidation authority, and swap-market reforms.",
+      "category": "intervention",
+      "countries": [
+        "USA"
+      ],
+      "companies": [],
+      "related_indicators": [],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "Public Law 111-203, Dodd-Frank Act",
+          "url": "https://www.congress.gov/111/plaws/publ203/PLAW-111publ203.pdf",
+          "publisher": "U.S. Congress"
+        }
+      ],
+      "verification": "verified"
+    },
+    {
+      "id": "housing-case-shiller-trough",
+      "date": "2012-02-01",
+      "date_precision": "month",
+      "title": "US national home prices reach post-crisis low",
+      "description": "The S&P/Case-Shiller US National Home Price Index bottomed in Feb 2012 at ~134.1 (NSA), a decline of roughly 27% from the April 2006 peak. Prices did not regain nominal peak until Oct 2016.",
+      "category": "recovery",
+      "countries": [
+        "USA"
+      ],
+      "companies": [],
+      "related_indicators": [
+        "CSUSHPINSA"
+      ],
+      "significance": "high",
+      "sources": [
+        {
+          "title": "S&P/Case-Shiller US National Home Price Index (CSUSHPINSA)",
+          "url": "https://fred.stlouisfed.org/series/CSUSHPINSA",
+          "publisher": "FRED, Federal Reserve Bank of St. Louis"
+        }
+      ],
+      "verification": "verified"
+    }
+  ]
+}

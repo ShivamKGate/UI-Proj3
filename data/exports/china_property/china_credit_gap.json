@@ -1,0 +1,641 @@
+{
+  "chart_id": "china_credit_gap",
+  "chapter": "china_property",
+  "title": "China private-sector credit-to-GDP gap (BIS)",
+  "description": "Residual-adjusted gap between credit-to-GDP and its long-run trend (percentage points).",
+  "type": "line",
+  "x_axis": {
+    "name": "quarter",
+    "unit": "date",
+    "type": "temporal"
+  },
+  "y_axis": {
+    "name": "credit_gap",
+    "unit": "percentage points",
+    "type": "quantitative"
+  },
+  "frequency": "Q",
+  "series": [
+    {
+      "id": "china_credit_gap",
+      "label": "China credit-to-GDP gap (non-financial private sector)"
+    }
+  ],
+  "observations": [
+    {
+      "x": "1995-Q4",
+      "y": -5.7443,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "1996-Q1",
+      "y": -6.4822,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "1996-Q2",
+      "y": -4.294,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "1996-Q3",
+      "y": -4.7218,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "1996-Q4",
+      "y": -2.4573,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "1997-Q1",
+      "y": 0.1199,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "1997-Q2",
+      "y": 0.1906,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "1997-Q3",
+      "y": 0.9427,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "1997-Q4",
+      "y": 3.1601,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "1998-Q1",
+      "y": 2.1104,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "1998-Q2",
+      "y": 3.0822,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "1998-Q3",
+      "y": 5.5349,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "1998-Q4",
+      "y": 6.7886,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "1999-Q1",
+      "y": 6.0513,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "1999-Q2",
+      "y": 6.5662,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "1999-Q3",
+      "y": 7.1177,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "1999-Q4",
+      "y": 16.2313,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2000-Q1",
+      "y": 14.5397,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2000-Q2",
+      "y": 10.0771,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2000-Q3",
+      "y": 9.9594,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2000-Q4",
+      "y": 11.2451,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2001-Q1",
+      "y": 1.3737,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2001-Q2",
+      "y": 2.2125,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2001-Q3",
+      "y": 1.2001,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2001-Q4",
+      "y": 1.2501,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2002-Q1",
+      "y": 8.4021,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2002-Q2",
+      "y": 9.5267,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2002-Q3",
+      "y": 10.0816,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2002-Q4",
+      "y": 10.0883,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2003-Q1",
+      "y": 11.5868,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2003-Q2",
+      "y": 15.121,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2003-Q3",
+      "y": 15.4064,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2003-Q4",
+      "y": 12.4722,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2004-Q1",
+      "y": 13.7849,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2004-Q2",
+      "y": 9.0561,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2004-Q3",
+      "y": 5.8193,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2004-Q4",
+      "y": 3.5488,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2005-Q1",
+      "y": 1.4678,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2005-Q2",
+      "y": -2.1418,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2005-Q3",
+      "y": -3.4523,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2005-Q4",
+      "y": -5.4861,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2006-Q1",
+      "y": -2.826,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2006-Q2",
+      "y": -2.4606,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2006-Q3",
+      "y": -4.1713,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2006-Q4",
+      "y": -6.4128,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2007-Q1",
+      "y": -5.2127,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2007-Q2",
+      "y": -5.0584,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2007-Q3",
+      "y": -6.177,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2007-Q4",
+      "y": -9.1907,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2008-Q1",
+      "y": -8.8748,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2008-Q2",
+      "y": -9.7188,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2008-Q3",
+      "y": -10.2383,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2008-Q4",
+      "y": -10.6774,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2009-Q1",
+      "y": 0.8407,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2009-Q2",
+      "y": 8.7953,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2009-Q3",
+      "y": 11.7222,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2009-Q4",
+      "y": 11.936,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2010-Q1",
+      "y": 13.4271,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2010-Q2",
+      "y": 13.9428,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2010-Q3",
+      "y": 12.4458,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2010-Q4",
+      "y": 10.629,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2011-Q1",
+      "y": 9.6959,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2011-Q2",
+      "y": 8.3157,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2011-Q3",
+      "y": 5.8871,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2011-Q4",
+      "y": 5.8533,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2012-Q1",
+      "y": 7.7811,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2012-Q2",
+      "y": 9.0301,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2012-Q3",
+      "y": 10.9226,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2012-Q4",
+      "y": 12.1888,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2013-Q1",
+      "y": 16.2103,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2013-Q2",
+      "y": 17.3342,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2013-Q3",
+      "y": 18.2885,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2013-Q4",
+      "y": 17.1575,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2014-Q1",
+      "y": 19.3854,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2014-Q2",
+      "y": 20.4386,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2014-Q3",
+      "y": 18.866,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2014-Q4",
+      "y": 18.6313,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2015-Q1",
+      "y": 20.5133,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2015-Q2",
+      "y": 20.9644,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2015-Q3",
+      "y": 21.7982,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2015-Q4",
+      "y": 23.9171,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2016-Q1",
+      "y": 25.4573,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2016-Q2",
+      "y": 21.8366,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2016-Q3",
+      "y": 18.4173,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2016-Q4",
+      "y": 15.8846,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2017-Q1",
+      "y": 14.2925,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2017-Q2",
+      "y": 9.9689,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2017-Q3",
+      "y": 6.4677,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2017-Q4",
+      "y": 2.3882,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2018-Q1",
+      "y": 1.0963,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2018-Q2",
+      "y": -1.9684,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2018-Q3",
+      "y": -4.891,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2018-Q4",
+      "y": -7.5952,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2019-Q1",
+      "y": -5.5235,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2019-Q2",
+      "y": -6.8167,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2019-Q3",
+      "y": -7.6129,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2019-Q4",
+      "y": -8.7489,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2020-Q1",
+      "y": -0.5144,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2020-Q2",
+      "y": 2.3637,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2020-Q3",
+      "y": 1.8216,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2020-Q4",
+      "y": -1.7034,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2021-Q1",
+      "y": -5.0188,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2021-Q2",
+      "y": -8.5463,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2021-Q3",
+      "y": -11.2176,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2021-Q4",
+      "y": -14.6778,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2022-Q1",
+      "y": -12.2035,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2022-Q2",
+      "y": -11.0748,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2022-Q3",
+      "y": -11.2709,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2022-Q4",
+      "y": -12.1593,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2023-Q1",
+      "y": -7.0176,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2023-Q2",
+      "y": -7.4824,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2023-Q3",
+      "y": -7.6885,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2023-Q4",
+      "y": -9.3138,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2024-Q1",
+      "y": -4.9524,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2024-Q2",
+      "y": -5.6406,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2024-Q3",
+      "y": -5.9445,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2024-Q4",
+      "y": -7.5782,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2025-Q1",
+      "y": -4.4329,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2025-Q2",
+      "y": -5.2967,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2025-Q3",
+      "y": -6.3859,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2025-Q4",
+      "y": -7.6883,
+      "series_id": "china_credit_gap"
+    },
+    {
+      "x": "2026-Q1",
+      "y": -5.1412,
+      "series_id": "china_credit_gap"
+    }
+  ],
+  "sources": [
+    "bis"
+  ],
+  "methodology": "BIS Dataflow WS_CREDIT_GAP, BORROWERS_CTY=CN, TC_BORROWERS=P (private non-financial sector).",
+  "last_updated": "2026-12-04T03:40:26Z"
+}

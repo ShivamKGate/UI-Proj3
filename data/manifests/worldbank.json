@@ -1,0 +1,257 @@
+[
+  {
+    "source": "World Bank Open Data API",
+    "series_or_id": "countries",
+    "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+    "local_path": "raw/worldbank/countries.json",
+    "retrieved_at": "2026-12-04T02:59:54Z",
+    "description": "World Bank country and aggregate reference list",
+    "coverage_start": null,
+    "coverage_end": null,
+    "record_count": 296,
+    "file_size_bytes": 76956,
+    "units": null,
+    "frequency": null,
+    "license": "CC BY 4.0 \u2014 World Bank Open Data (attribution required)",
+    "sha256": "dbfaeb48ad210be921a9ae3cf559ab014fa562c5cd0550d41ff19d27ea2649c0",
+    "notes": "",
+    "extra": {}
+  },
+  {
+    "source": "World Bank Open Data API",
+    "series_or_id": "NY.GDP.MKTP.KD.ZG",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=1990:2026",
+    "local_path": "raw/worldbank/NY.GDP.MKTP.KD.ZG.json",
+    "retrieved_at": "2026-12-04T02:59:54Z",
+    "description": "GDP growth (annual %)",
+    "coverage_start": "1990",
+    "coverage_end": "2025",
+    "record_count": 9023,
+    "file_size_bytes": 2308566,
+    "units": null,
+    "frequency": "A",
+    "license": "CC BY 4.0 \u2014 World Bank Open Data (attribution required)",
+    "sha256": "eb1c374295d45d10c3e047a97a1ce828ebd1cff73a0fc44f9e5afcc058e79880",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "dotcom",
+        "housing",
+        "china_property",
+        "ai"
+      ]
+    }
+  },
+  {
+    "source": "World Bank Open Data API",
+    "series_or_id": "NY.GDP.MKTP.CD",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?format=json&date=1990:2026",
+    "local_path": "raw/worldbank/NY.GDP.MKTP.CD.json",
+    "retrieved_at": "2026-12-04T02:59:54Z",
+    "description": "GDP (current US$)",
+    "coverage_start": "1990",
+    "coverage_end": "2025",
+    "record_count": 9129,
+    "file_size_bytes": 2236547,
+    "units": null,
+    "frequency": "A",
+    "license": "CC BY 4.0 \u2014 World Bank Open Data (attribution required)",
+    "sha256": "f395f7a33c0fa2a59b7432533483044c6e2eed29c8f7d351eec363a9269cf18f",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "dotcom",
+        "housing",
+        "china_property",
+        "ai"
+      ]
+    }
+  },
+  {
+    "source": "World Bank Open Data API",
+    "series_or_id": "SL.UEM.TOTL.ZS",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?format=json&date=1990:2026",
+    "local_path": "raw/worldbank/SL.UEM.TOTL.ZS.json",
+    "retrieved_at": "2026-12-04T02:59:54Z",
+    "description": "Unemployment, total (% of total labor force, ILO)",
+    "coverage_start": "1991",
+    "coverage_end": "2025",
+    "record_count": 8211,
+    "file_size_bytes": 2637217,
+    "units": null,
+    "frequency": "A",
+    "license": "CC BY 4.0 \u2014 World Bank Open Data (attribution required)",
+    "sha256": "09f71e58d79f97d3ef16820226dbcb390496f6aa618734a5c920e731bd4372f5",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "dotcom",
+        "housing",
+        "china_property"
+      ]
+    }
+  },
+  {
+    "source": "World Bank Open Data API",
+    "series_or_id": "FP.CPI.TOTL.ZG",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL.ZG?format=json&date=1990:2026",
+    "local_path": "raw/worldbank/FP.CPI.TOTL.ZG.json",
+    "retrieved_at": "2026-12-04T02:59:54Z",
+    "description": "Inflation, consumer prices (annual %)",
+    "coverage_start": "1990",
+    "coverage_end": "2025",
+    "record_count": 7899,
+    "file_size_bytes": 2418711,
+    "units": null,
+    "frequency": "A",
+    "license": "CC BY 4.0 \u2014 World Bank Open Data (attribution required)",
+    "sha256": "8166979994a42ce5a0b13b66668bf5a14d1cde4e3acf3dfed71e4c09353bd26d",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "dotcom",
+        "housing",
+        "china_property",
+        "ai"
+      ]
+    }
+  },
+  {
+    "source": "World Bank Open Data API",
+    "series_or_id": "FS.AST.PRVT.GD.ZS",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/FS.AST.PRVT.GD.ZS?format=json&date=1990:2026",
+    "local_path": "raw/worldbank/FS.AST.PRVT.GD.ZS.json",
+    "retrieved_at": "2026-12-04T02:59:54Z",
+    "description": "Domestic credit to private sector (% of GDP)",
+    "coverage_start": "1990",
+    "coverage_end": "2025",
+    "record_count": 6751,
+    "file_size_bytes": 2499526,
+    "units": null,
+    "frequency": "A",
+    "license": "CC BY 4.0 \u2014 World Bank Open Data (attribution required)",
+    "sha256": "3eef1cb5037468d2b3eb6d22756109c3cf73c59a1452754198c66f31b43a94fa",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing",
+        "china_property"
+      ]
+    }
+  },
+  {
+    "source": "World Bank Open Data API",
+    "series_or_id": "BX.KLT.DINV.CD.WD",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/BX.KLT.DINV.CD.WD?format=json&date=1990:2026",
+    "local_path": "raw/worldbank/BX.KLT.DINV.CD.WD.json",
+    "retrieved_at": "2026-12-04T02:59:54Z",
+    "description": "Foreign direct investment, net inflows (BoP, current US$)",
+    "coverage_start": "1990",
+    "coverage_end": "2025",
+    "record_count": 8642,
+    "file_size_bytes": 2628623,
+    "units": null,
+    "frequency": "A",
+    "license": "CC BY 4.0 \u2014 World Bank Open Data (attribution required)",
+    "sha256": "f1c1042001c990388f88609579a112a16cecdb79c0547509de0fc289c9fe9904",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "china_property",
+        "ai"
+      ]
+    }
+  },
+  {
+    "source": "World Bank Open Data API",
+    "series_or_id": "NE.EXP.GNFS.CD",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NE.EXP.GNFS.CD?format=json&date=1990:2026",
+    "local_path": "raw/worldbank/NE.EXP.GNFS.CD.json",
+    "retrieved_at": "2026-12-04T02:59:54Z",
+    "description": "Exports of goods and services (current US$)",
+    "coverage_start": "1990",
+    "coverage_end": "2025",
+    "record_count": 7713,
+    "file_size_bytes": 2468979,
+    "units": null,
+    "frequency": "A",
+    "license": "CC BY 4.0 \u2014 World Bank Open Data (attribution required)",
+    "sha256": "7c19fc521d03858a5d8b1931e1a526b710cc712df3c70cbd0c271e7957073d78",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing",
+        "china_property"
+      ]
+    }
+  },
+  {
+    "source": "World Bank Open Data API",
+    "series_or_id": "NE.IMP.GNFS.CD",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NE.IMP.GNFS.CD?format=json&date=1990:2026",
+    "local_path": "raw/worldbank/NE.IMP.GNFS.CD.json",
+    "retrieved_at": "2026-12-04T02:59:54Z",
+    "description": "Imports of goods and services (current US$)",
+    "coverage_start": "1990",
+    "coverage_end": "2025",
+    "record_count": 7764,
+    "file_size_bytes": 2469581,
+    "units": null,
+    "frequency": "A",
+    "license": "CC BY 4.0 \u2014 World Bank Open Data (attribution required)",
+    "sha256": "373fe4a63425ea41d76eb37ea8ecf158d5c8a335062eb43e1cc53f1baf2fdfea",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing",
+        "china_property"
+      ]
+    }
+  },
+  {
+    "source": "World Bank Open Data API",
+    "series_or_id": "CM.MKT.LCAP.CD",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/CM.MKT.LCAP.CD?format=json&date=1990:2026",
+    "local_path": "raw/worldbank/CM.MKT.LCAP.CD.json",
+    "retrieved_at": "2026-12-04T02:59:54Z",
+    "description": "Market capitalization of listed domestic companies (current US$)",
+    "coverage_start": "1990",
+    "coverage_end": "2025",
+    "record_count": 3293,
+    "file_size_bytes": 2608783,
+    "units": null,
+    "frequency": "A",
+    "license": "CC BY 4.0 \u2014 World Bank Open Data (attribution required)",
+    "sha256": "1f92250ab69cd8de5d79cce0acaa6c3f75541f8316e2e15db324c20b361945e5",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "dotcom",
+        "ai"
+      ]
+    }
+  },
+  {
+    "source": "World Bank Open Data API",
+    "series_or_id": "FB.AST.NPER.ZS",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/FB.AST.NPER.ZS?format=json&date=1990:2026",
+    "local_path": "raw/worldbank/FB.AST.NPER.ZS.json",
+    "retrieved_at": "2026-12-04T02:59:54Z",
+    "description": "Bank nonperforming loans to total gross loans (%)",
+    "coverage_start": "2000",
+    "coverage_end": "2025",
+    "record_count": 2357,
+    "file_size_bytes": 2466286,
+    "units": null,
+    "frequency": "A",
+    "license": "CC BY 4.0 \u2014 World Bank Open Data (attribution required)",
+    "sha256": "ba703f7afe85fd857227b451a16c1cf3eca49b732b6cb94eb3e469887f9bc31a",
+    "notes": "",
+    "extra": {
+      "chapters": [
+        "housing",
+        "china_property"
+      ]
+    }
+  }
+]
