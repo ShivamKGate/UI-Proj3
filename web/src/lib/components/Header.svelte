@@ -1,0 +1,54 @@
+<header class="header">
+  <h1>BubbleWatch</h1>
+  <p class="desc">
+    A timeline of 4 bubbles. Each section opens a bubble and synopsis.
+  </p>
+  <p class="team">
+    <span>Shivam Kharangate</span>
+    <span>Nipun Chandra</span>
+  </p>
+</header>
+
+<style>
+  .header {
+    position: relative;
+    z-index: 2;
+    width: min(22rem, calc(100% - 2rem));
+    margin: 1.25rem 0 0 1.5rem;
+    padding: 1rem 1.1rem 1.15rem;
+    border: 1px solid rgba(232, 238, 248, 0.12);
+    background: rgba(8, 12, 22, 0.55);
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  h1 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: clamp(1.45rem, 2.6vw, 1.85rem);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+
+  .desc {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.45;
+    color: rgba(232, 238, 248, 0.88);
+  }
+
+  .team {
+    margin: 0.15rem 0 0;
+    padding-top: 0.55rem;
+    border-top: 1px solid rgba(232, 238, 248, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    font-size: 0.8rem;
+    line-height: 1.35;
+    color: var(--text-muted);
+  }
+</style>

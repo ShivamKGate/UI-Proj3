@@ -4,10 +4,10 @@ An immersive, Apple-inspired interactive documentary about four major economic
 bubbles — the dot-com bubble, the global housing crisis, the Chinese property
 crisis, and the AI investment boom.
 
-This repository contains the **research and data pipeline** for BubbleWatch.
-The frontend (React + TypeScript + Three.js + GSAP) lives in a separate
-workstream maintained by the teammate; it consumes JSON datasets under
-`data/exports/` and is never required to touch the source filings.
+This repository contains the **research and data pipeline** for BubbleWatch
+plus the **Svelte + pure WebGL** frontend under `web/` (no Three.js).
+The UI consumes JSON datasets under `data/exports/` and does not touch
+source filings. See `web/README.md` for the frontend and remaining TODOs.
 
 ## Quick start
 
