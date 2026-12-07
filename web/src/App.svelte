@@ -6,10 +6,15 @@
   import { BUBBLES } from './lib/bubbles.js'
 
   let selectedId = $state(null)
+  let hoveredId = $state(null)
 
   const selected = $derived(
     BUBBLES.find((bubble) => bubble.id === selectedId) ?? null,
   )
+
+  function toggleSelect(id) {
+    selectedId = selectedId === id ? null : id
+  }
 </script>
 
 <div class="app-shell">
@@ -19,8 +24,10 @@
   <main class="stage">
     <TimelineControls
       {selectedId}
-      onselect={(id) => {
-        selectedId = selectedId === id ? null : id
+      {hoveredId}
+      onselect={toggleSelect}
+      onhover={(id) => {
+        hoveredId = id
       }}
     />
   </main>
@@ -32,16 +39,15 @@
   .app-shell {
     position: relative;
     min-height: 100vh;
-    display: grid;
-    grid-template-rows: auto 1fr auto;
   }
 
   .stage {
-    position: relative;
-    z-index: 1;
+    position: absolute;
+    inset: 0;
+    z-index: 4;
     display: flex;
-    flex-direction: column;
+    align-items: center;
     justify-content: center;
-    min-height: 0;
+    pointer-events: none;
   }
 </style>

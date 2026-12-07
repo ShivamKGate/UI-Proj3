@@ -11,10 +11,12 @@
 
 <style>
   .header {
-    position: relative;
-    z-index: 2;
-    width: min(22rem, calc(100% - 2rem));
-    margin: 1.25rem 0 0 1.5rem;
+    position: absolute;
+    top: 1.25rem;
+    left: 1.5rem;
+    z-index: 5;
+    width: min(22rem, calc(100% - 3rem));
+    margin: 0;
     padding: 1rem 1.1rem 1.15rem;
     border: 1px solid rgba(232, 238, 248, 0.12);
     background: rgba(8, 12, 22, 0.55);
