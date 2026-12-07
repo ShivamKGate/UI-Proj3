@@ -2,18 +2,27 @@
   import { BUBBLES } from '../bubbles.js'
 
   let {
+    bubbles = BUBBLES,
     selectedId = null,
     hoveredId = null,
     onselect = () => {},
+    onpreview = () => {},
     onhover = () => {},
   } = $props()
+
+  function handleClick(id) {
+    // Light up the synopsis immediately, then launch the presentation on the
+    // next frame so users briefly see the sphere "catch" before it zooms out.
+    onpreview(id)
+    requestAnimationFrame(() => onselect(id))
+  }
 </script>
 
 <section class="timeline" aria-label="Bubble timeline">
   <div class="rail" aria-hidden="true"></div>
 
   <ol class="stops">
-    {#each BUBBLES as bubble (bubble.id)}
+    {#each bubbles as bubble (bubble.id)}
       <li
         class="stop"
         class:above={bubble.side === 'above'}
@@ -27,9 +36,12 @@
           class:hovered={hoveredId === bubble.id}
           aria-pressed={selectedId === bubble.id}
           aria-label={`Bubble ${bubble.index}: ${bubble.label}`}
+          data-bubble-id={bubble.id}
           onpointerenter={() => onhover(bubble.id)}
           onpointerleave={() => onhover(null)}
-          onclick={() => onselect(bubble.id)}
+          onfocus={() => onhover(bubble.id)}
+          onblur={() => onhover(null)}
+          onclick={() => handleClick(bubble.id)}
         >
           <span class="shine" aria-hidden="true"></span>
           <span class="rim" aria-hidden="true"></span>
@@ -127,7 +139,7 @@
     width: 6.75rem;
     height: 6.75rem;
     border-radius: 50%;
-    border: 1px solid rgba(230, 245, 255, 0.45);
+    border: 1px solid rgba(230, 245, 255, 0.28);
     padding: 0;
     margin: 0;
     cursor: pointer;
@@ -138,30 +150,25 @@
     appearance: none;
     -webkit-appearance: none;
     background:
-      radial-gradient(circle at 28% 22%, rgba(255, 255, 255, 0.7) 0%, rgba(255, 255, 255, 0.18) 14%, transparent 34%),
-      radial-gradient(circle at 72% 76%, rgba(90, 255, 190, 0.38) 0%, transparent 36%),
-      radial-gradient(circle at 82% 28%, rgba(190, 120, 255, 0.4) 0%, transparent 34%),
-      radial-gradient(circle at 45% 55%, rgba(140, 200, 255, 0.06) 0%, rgba(120, 80, 200, 0.05) 45%, transparent 70%);
-    backdrop-filter: blur(2px);
+      radial-gradient(circle at 28% 22%, rgba(255, 255, 255, 0.38) 0%, rgba(255, 255, 255, 0.08) 18%, transparent 38%),
+      radial-gradient(circle at 72% 76%, rgba(90, 255, 190, 0.1) 0%, transparent 40%),
+      radial-gradient(circle at 82% 28%, rgba(190, 120, 255, 0.12) 0%, transparent 38%);
     box-shadow:
-      inset 0 0 0 1px rgba(255, 255, 255, 0.18),
-      inset 0 -14px 28px rgba(70, 230, 170, 0.16),
-      inset 0 16px 30px rgba(170, 120, 255, 0.18),
-      0 0 0 1px rgba(160, 120, 255, 0.12),
-      0 0 22px rgba(150, 110, 255, 0.22),
-      0 0 42px rgba(70, 220, 170, 0.12);
+      inset 0 0 0 1px rgba(255, 255, 255, 0.14),
+      0 0 18px rgba(150, 110, 255, 0.18),
+      0 0 32px rgba(70, 220, 170, 0.08);
     transition:
-      transform 180ms ease,
-      box-shadow 180ms ease,
-      border-color 180ms ease,
-      filter 180ms ease;
+      transform 260ms cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 260ms ease,
+      border-color 260ms ease,
+      filter 260ms ease;
   }
 
   .bubble:focus-visible {
     box-shadow:
-      inset 0 0 0 1px rgba(255, 255, 255, 0.22),
-      0 0 0 2px rgba(180, 140, 255, 0.55),
-      0 0 28px rgba(150, 110, 255, 0.3);
+      inset 0 0 0 1px rgba(255, 255, 255, 0.28),
+      0 0 0 3px rgba(190, 150, 255, 0.75),
+      0 0 32px rgba(150, 110, 255, 0.4);
   }
 
   .stop.above .bubble:hover,
@@ -178,42 +185,37 @@
 
   .bubble:hover,
   .bubble.hovered {
-    border-color: rgba(200, 255, 230, 0.65);
-    filter: saturate(1.2);
+    border-color: rgba(200, 255, 230, 0.45);
     box-shadow:
-      inset 0 0 0 1px rgba(255, 255, 255, 0.28),
-      inset 0 -16px 32px rgba(90, 255, 190, 0.24),
-      inset 0 18px 34px rgba(190, 130, 255, 0.26),
-      0 0 28px rgba(170, 120, 255, 0.34),
-      0 0 52px rgba(80, 230, 180, 0.18);
+      inset 0 0 0 1px rgba(255, 255, 255, 0.2),
+      0 0 24px rgba(170, 120, 255, 0.3),
+      0 0 46px rgba(80, 230, 180, 0.14);
   }
 
   .bubble.active {
-    border-color: rgba(230, 255, 245, 0.8);
-    filter: saturate(1.28) brightness(1.05);
+    border-color: rgba(230, 255, 245, 0.65);
     box-shadow:
-      inset 0 0 0 1px rgba(255, 255, 255, 0.32),
-      inset 0 -18px 34px rgba(100, 255, 200, 0.28),
-      inset 0 20px 36px rgba(200, 140, 255, 0.3),
-      0 0 32px rgba(180, 130, 255, 0.4),
-      0 0 60px rgba(90, 235, 185, 0.22);
+      inset 0 0 0 1px rgba(255, 255, 255, 0.26),
+      0 0 30px rgba(180, 130, 255, 0.36),
+      0 0 54px rgba(90, 235, 185, 0.18);
   }
 
   .shine {
     position: absolute;
     top: 14%;
     left: 18%;
-    width: 34%;
-    height: 22%;
+    width: 30%;
+    height: 20%;
     border-radius: 50%;
     background: linear-gradient(
       160deg,
-      rgba(255, 255, 255, 0.75),
-      rgba(255, 255, 255, 0.15) 55%,
+      rgba(255, 255, 255, 0.5),
+      rgba(255, 255, 255, 0.08) 55%,
       transparent
     );
     filter: blur(0.5px);
     pointer-events: none;
+    opacity: 0.7;
   }
 
   .rim {
@@ -287,33 +289,90 @@
       height: 15rem;
     }
 
+    .stops {
+      padding: 0 2%;
+      gap: 0.4rem;
+    }
+
     .bubble {
-      width: 5rem;
-      height: 5rem;
+      width: 4.4rem;
+      height: 4.4rem;
     }
 
     .stop.above .bubble {
-      bottom: calc(50% + 1.1rem);
+      bottom: calc(50% + 0.9rem);
     }
 
     .stop.below .bubble {
-      top: calc(50% + 1.1rem);
+      top: calc(50% + 0.9rem);
     }
 
     .tick {
-      height: 1.1rem;
+      height: 0.9rem;
     }
 
     .stop.above .meta {
-      bottom: calc(50% + 1.1rem + 5rem + 0.4rem);
+      bottom: calc(50% + 0.9rem + 4.4rem + 0.4rem);
     }
 
     .stop.below .meta {
-      top: calc(50% + 1.1rem + 5rem + 0.4rem);
+      top: calc(50% + 0.9rem + 4.4rem + 0.4rem);
     }
 
     .meta {
-      max-width: 5.5rem;
+      max-width: 4.8rem;
+    }
+
+    .meta strong {
+      font-size: 0.72rem;
+    }
+
+    .meta small {
+      font-size: 0.64rem;
+    }
+
+    .index {
+      font-size: 0.8rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .timeline {
+      height: 13rem;
+    }
+
+    .bubble {
+      width: 3.6rem;
+      height: 3.6rem;
+    }
+
+    .stop.above .bubble {
+      bottom: calc(50% + 0.75rem);
+    }
+
+    .stop.below .bubble {
+      top: calc(50% + 0.75rem);
+    }
+
+    .stop.above .meta {
+      bottom: calc(50% + 0.75rem + 3.6rem + 0.35rem);
+    }
+
+    .stop.below .meta {
+      top: calc(50% + 0.75rem + 3.6rem + 0.35rem);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .bubble,
+    .stop.above .bubble:hover,
+    .stop.above .bubble.hovered,
+    .stop.above .bubble.active,
+    .stop.below .bubble:hover,
+    .stop.below .bubble.hovered,
+    .stop.below .bubble.active {
+      transition: none;
+      transform: translateX(-50%);
     }
   }
 </style>

@@ -32,6 +32,12 @@ body {
   overflow: hidden;
 }
 
+body.presenting {
+  overflow-y: auto;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
 #app {
   min-height: 100vh;
 }

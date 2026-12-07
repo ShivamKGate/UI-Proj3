@@ -1,26 +1,127 @@
 <script>
-  import { onMount, onDestroy } from 'svelte'
+  import { onMount, onDestroy, tick } from 'svelte'
   import { BubbleScene } from '../webgl/BubbleScene.js'
+  import { BUBBLES } from '../bubbles.js'
+
+  let {
+    bubbles = BUBBLES,
+    selectedId = null,
+    hoveredId = null,
+    showSpheres = true,
+    onhover = () => {},
+    onselect = () => {},
+  } = $props()
 
   let canvas
   /** @type {BubbleScene | null} */
   let scene = null
-  let failed = false
+  let failed = $state(false)
+  let resizeObserver = null
+  let motionMedia = null
+  let motionListener = null
+
+  function measureCssBubbles() {
+    if (!scene) return
+    const nodes = document.querySelectorAll('[data-bubble-id]')
+    if (!nodes.length) return
+    const centers = []
+    nodes.forEach((node) => {
+      const id = node.getAttribute('data-bubble-id')
+      const rect = node.getBoundingClientRect()
+      if (!rect.width) return
+      centers.push({
+        id,
+        clientX: rect.left + rect.width / 2,
+        clientY: rect.top + rect.height / 2,
+        // Use half the rect width as radius; scale(1.08) hover adds a bit
+        // of inflation that we ignore to keep the base alignment stable.
+        radiusPx: rect.width / 2,
+      })
+    })
+    scene.syncFromDom(centers)
+  }
+
+  async function scheduleMeasure() {
+    await tick()
+    requestAnimationFrame(measureCssBubbles)
+  }
 
   onMount(() => {
     try {
-      scene = new BubbleScene(canvas)
+      scene = new BubbleScene(canvas, {
+        onHover: (id) => onhover(id),
+        onSelect: (id) => onselect(id),
+      })
       scene.start()
     } catch (err) {
       console.error(err)
       failed = true
+      return
+    }
+
+    scheduleMeasure()
+
+    const onResize = () => scheduleMeasure()
+    window.addEventListener('resize', onResize)
+
+    resizeObserver = new ResizeObserver(() => measureCssBubbles())
+    const timeline = document.querySelector('.timeline')
+    if (timeline) resizeObserver.observe(timeline)
+
+    motionMedia = window.matchMedia('(prefers-reduced-motion: reduce)')
+    scene.setReducedMotion(motionMedia.matches)
+    motionListener = (e) => scene?.setReducedMotion(e.matches)
+    motionMedia.addEventListener('change', motionListener)
+
+    return () => {
+      window.removeEventListener('resize', onResize)
+      motionMedia?.removeEventListener('change', motionListener)
     }
   })
 
+  // Re-measure when the bubble list hydrates with chapter data (names/count
+  // stay stable, but layout can jiggle if a label wrap changes).
+  $effect(() => {
+    void bubbles
+    scheduleMeasure()
+  })
+
+  // Mirror app-state selection/hover into the scene so the shader highlights.
+  $effect(() => {
+    if (!scene) return
+    scene.setSelected(selectedId)
+  })
+
+  $effect(() => {
+    if (!scene) return
+    scene.setUiHovered(hoveredId)
+  })
+
+  $effect(() => {
+    if (!scene) return
+    scene.showSpheres = showSpheres
+  })
+
   onDestroy(() => {
+    resizeObserver?.disconnect()
     scene?.destroy()
     scene = null
   })
+
+  function onCanvasMove(e) {
+    if (!scene) return
+    scene.handlePointerMove(e.clientX, e.clientY)
+  }
+
+  function onCanvasLeave() {
+    scene?.handlePointerLeave()
+  }
+
+  function onCanvasClick(e) {
+    if (!scene) return
+    const id = scene.pick(e.clientX, e.clientY)
+    if (id) onselect(id)
+  }
 </script>
 
 <div class="space" class:fallback={failed} aria-hidden="true">
@@ -33,13 +134,19 @@
     <div class="dust dust-b"></div>
     <div class="haze"></div>
   </div>
-  <canvas bind:this={canvas} class="gl"></canvas>
+  <canvas
+    bind:this={canvas}
+    class="gl"
+    onpointermove={onCanvasMove}
+    onpointerleave={onCanvasLeave}
+    onclick={onCanvasClick}
+  ></canvas>
   <div class="wash"></div>
 </div>
 
 <style>
   .space {
-    position: absolute;
+    position: fixed;
     inset: 0;
     z-index: 0;
     overflow: hidden;
@@ -158,7 +265,8 @@
     display: block;
     width: 100%;
     height: 100%;
-    pointer-events: none;
+    pointer-events: auto;
+    cursor: default;
   }
 
   .wash {

@@ -22,7 +22,7 @@ const TARGET = [0, -0.15, 0]
 const UP = [0, 1, 0]
 const FOV = Math.PI / 5.2
 
-function bubbleLayout() {
+function fallbackLayout() {
   const xs = [-3.2, -1.05, 1.05, 3.2]
   return BUBBLES.map((bubble, i) => ({
     id: bubble.id,
@@ -37,6 +37,17 @@ function bubbleLayout() {
 
 function lerp(a, b, t) {
   return a + (b - a) * t
+}
+
+/**
+ * Cast a screen pixel into the z=0 world plane using the shared perspective
+ * camera. Returns null if the ray is parallel to the plane.
+ */
+function screenToPlaneZ0(clientX, clientY, canvas) {
+  const { origin, dir } = screenRay(clientX, clientY, canvas, EYE, TARGET, UP, FOV)
+  if (Math.abs(dir[2]) < 1e-5) return null
+  const t = -origin[2] / dir[2]
+  return [origin[0] + dir[0] * t, origin[1] + dir[1] * t, 0]
 }
 
 export class BubbleScene {
@@ -58,16 +69,22 @@ export class BubbleScene {
       throw new Error('WebGL is not available in this browser.')
     }
 
-    this.bubbles = bubbleLayout()
+    this.bubbles = fallbackLayout()
     this.hoveredId = null
     this.selectedId = null
     /** external hover from timeline UI (takes priority with canvas hover merge) */
     this.uiHoveredId = null
-    this.showSpheres = false
+    this.showSpheres = true
+    this.reducedMotion = false
 
     this._raf = 0
     this._running = false
+    this._startTime = performance.now()
     this._init()
+  }
+
+  setReducedMotion(flag) {
+    this.reducedMotion = !!flag
   }
 
   _init() {
@@ -88,6 +105,8 @@ export class BubbleScene {
       'uDirLightColor',
       'uShininess',
       'uSpecularScale',
+      'uTime',
+      'uIridescence',
     ])
     this.starUniforms = getUniforms(gl, this.starProgram, ['uView', 'uProjection'])
 
@@ -158,6 +177,33 @@ export class BubbleScene {
   }
 
   /**
+   * Align the WebGL spheres to the on-screen CSS bubbles.
+   * @param {Array<{ id: string, clientX: number, clientY: number, radiusPx: number }>} centers
+   */
+  syncFromDom(centers) {
+    for (const center of centers) {
+      const bubble = this.bubbles.find((b) => b.id === center.id)
+      if (!bubble) continue
+      const world = screenToPlaneZ0(center.clientX, center.clientY, this.canvas)
+      if (!world) continue
+      bubble.x = world[0]
+      bubble.y = world[1]
+      bubble.z = 0
+
+      // Project a point `radiusPx` away on the X axis to the same plane to
+      // derive the world-space radius at this depth.
+      const edge = screenToPlaneZ0(
+        center.clientX + center.radiusPx,
+        center.clientY,
+        this.canvas,
+      )
+      if (edge) {
+        bubble.radius = Math.max(0.1, Math.hypot(edge[0] - world[0], edge[1] - world[1]))
+      }
+    }
+  }
+
+  /**
    * pick closest bubble under the cursor, returning id or null
    * @param {number} clientX
    * @param {number} clientY
@@ -224,11 +270,12 @@ export class BubbleScene {
 
   _updateScales() {
     const hoverId = this._activeHoverId()
+    const smoothing = this.reducedMotion ? 1 : 0.14
     for (const bubble of this.bubbles) {
       let target = 1
-      if (bubble.id === this.selectedId) target = 1.16
+      if (bubble.id === this.selectedId) target = 1.18
       else if (bubble.id === hoverId) target = 1.1
-      bubble.scale = lerp(bubble.scale, target, 0.14)
+      bubble.scale = lerp(bubble.scale, target, smoothing)
     }
   }
 
@@ -267,12 +314,14 @@ export class BubbleScene {
   _drawBubbles(view, proj) {
     const gl = this.gl
     const hoverId = this._activeHoverId()
+    const time = this.reducedMotion ? 0 : (performance.now() - this._startTime) / 1000
 
     gl.useProgram(this.bubbleProgram)
     gl.uniformMatrix4fv(this.bubbleUniforms.uView, false, view)
     gl.uniformMatrix4fv(this.bubbleUniforms.uProjection, false, proj)
     gl.uniform3fv(this.bubbleUniforms.uCameraPos, EYE)
     gl.uniform3fv(this.bubbleUniforms.uDirLightDir, [0.45, 0.85, 0.35])
+    gl.uniform1f(this.bubbleUniforms.uTime, time)
 
     const stride = 24
     gl.bindBuffer(gl.ARRAY_BUFFER, this.sphereBuffer)
@@ -298,21 +347,22 @@ export class BubbleScene {
         const r = bubble.radius * bubble.scale
 
         const color = isSelected
-          ? [0.72, 0.86, 1.0]
+          ? [0.78, 0.9, 1.0]
           : isHovered
-            ? [0.66, 0.82, 1.0]
+            ? [0.72, 0.86, 1.0]
             : bubble.color
 
         const ambient = isSelected
-          ? [0.34, 0.4, 0.52]
+          ? [0.3, 0.36, 0.5]
           : isHovered
-            ? [0.28, 0.34, 0.44]
-            : [0.22, 0.26, 0.34]
+            ? [0.26, 0.32, 0.44]
+            : [0.2, 0.24, 0.34]
 
-        const light = isSelected || isHovered ? [0.9, 0.94, 1.0] : [0.75, 0.8, 0.95]
-        const alpha = isSelected ? 0.42 : isHovered ? 0.36 : 0.28
-        const shininess = isSelected ? 64 : isHovered ? 56 : 48
-        const specular = isSelected ? 1.15 : isHovered ? 1.0 : 0.85
+        const light = isSelected || isHovered ? [0.95, 0.96, 1.0] : [0.78, 0.82, 0.95]
+        const alpha = isSelected ? 0.4 : isHovered ? 0.34 : 0.26
+        const shininess = isSelected ? 80 : isHovered ? 70 : 60
+        const specular = isSelected ? 1.25 : isHovered ? 1.1 : 0.9
+        const iridescence = isSelected ? 1.15 : isHovered ? 1.0 : 0.85
 
         const model = multiply(
           translation(bubble.x, bubble.y, bubble.z),
@@ -326,6 +376,7 @@ export class BubbleScene {
         gl.uniform1f(this.bubbleUniforms.uAlpha, alpha)
         gl.uniform1f(this.bubbleUniforms.uShininess, shininess)
         gl.uniform1f(this.bubbleUniforms.uSpecularScale, specular)
+        gl.uniform1f(this.bubbleUniforms.uIridescence, iridescence)
         gl.drawElements(gl.TRIANGLES, this.sphereIndexCount, gl.UNSIGNED_SHORT, 0)
       }
     }

@@ -53,4 +53,21 @@
     line-height: 1.35;
     color: var(--text-muted);
   }
+
+  @media (max-width: 720px) {
+    .header {
+      top: 0.75rem;
+      left: 0.75rem;
+      width: min(18rem, calc(100% - 1.5rem));
+      padding: 0.75rem 0.85rem 0.85rem;
+    }
+
+    .desc {
+      font-size: 0.8rem;
+    }
+
+    .team {
+      font-size: 0.72rem;
+    }
+  }
 </style>

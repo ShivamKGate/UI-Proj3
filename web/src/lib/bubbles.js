@@ -1,3 +1,7 @@
+/**
+ * Bubble metadata — the shape timeline uses.
+ * Synopsis is a safe fallback shown until the chapter.json is fetched.
+ */
 export const BUBBLES = [
   {
     id: 'dotcom',
@@ -36,3 +40,40 @@ export const BUBBLES = [
       'Compute, capex, and narrative race ahead of proven economic returns.',
   },
 ]
+
+/** Format the chapter.period as a display string like "1995–2001". */
+function formatPeriod(period) {
+  if (!period?.start) return null
+  const startYear = period.start.slice(0, 4)
+  const endYear = period.end ? period.end.slice(0, 4) : 'now'
+  return `${startYear}–${endYear}`
+}
+
+/**
+ * Fetch and merge chapter.json for one bubble. Returns the original bubble
+ * unmodified if the fetch fails so the UI stays usable offline.
+ */
+export async function loadChapter(bubble) {
+  try {
+    const res = await fetch(`/exports/${bubble.id}/chapter.json`)
+    if (!res.ok) return bubble
+    const chapter = await res.json()
+    return {
+      ...bubble,
+      title: chapter.title ?? bubble.label,
+      subtitle: chapter.subtitle ?? null,
+      year: formatPeriod(chapter.period) ?? bubble.year,
+      synopsis: chapter.intro ?? bubble.synopsis,
+      sections: chapter.sections ?? [],
+      caveats: chapter.caveats ?? [],
+    }
+  } catch (err) {
+    console.warn(`chapter ${bubble.id} failed to load`, err)
+    return bubble
+  }
+}
+
+/** Load all chapters in parallel. */
+export function loadAllChapters() {
+  return Promise.all(BUBBLES.map(loadChapter))
+}
