@@ -1,6 +1,8 @@
 # BubbleWatch Frontend
 
-Svelte + Vite UI with WebGL based graphics. 
+Svelte + Vite UI with WebGL based graphics.
+
+Live site: https://shivamkgate.github.io/UI-Proj3/
 
 ## Run locally
 
@@ -10,30 +12,24 @@ npm install
 npm run dev
 ```
 
-## Shivam's done so far
+`public/exports` is auto-linked to `../data/exports` when Vite starts
+(Windows junction or directory symlink). Chapter + chart JSON load relative to
+the Vite base path.
 
-- App shell, header, synopsis panel, centered 4-bubble timeline
-- CSS soap-bubble look (translucent + purple/green rim)
-- Hover / select wiring from timeline → synopsis
-- WebGL modules: `math`, `glutils`, `geometry`, `shaders`, `BubbleScene`
-- Starfield + galaxy CSS backdrop
-- Sphere draw / ray-pick code exists but is off (`showSpheres = false`) so the
-  CSS bubbles stay the single aligned visual
+Pushes to `main` build and deploy `web/dist` through GitHub Actions. GitHub
+Pages must use **GitHub Actions** as its source in the repository settings.
 
-## Nipun TODOs
+## Done (Shivam + Nipun)
 
-Work left is mostly WebGL practice, data, motion, and polish:
+- App shell, translucent header, hover synopsis card, centered timeline
+- CSS + WebGL soap bubbles (iridescence, pick, rail sync)
+- Click → scroll presentation with stories + charts + hover tooltips
+- Research JSON wired (`loadAllChapters`, chart fetch incl. `comparison/`)
+- Chart fixes: nominal bars, `YYYY-Qn` dates, log-scale scatter
+- Responsive breakpoints + `prefers-reduced-motion`
 
-1. **WebGL spheres on the rail** — set `BubbleScene.showSpheres = true`, then
-   position/scale the four spheres so they sit on the same centers as the CSS
-   bubbles (or replace the CSS fill and keep labels/ticks). Use the existing
-   pick helpers in `math.js` / `BubbleScene.js`.
-2. **Soap-film shader** — push purple / green iridescence on the WebGL
-   spheres (course math only, no new libs). CSS already hints the look.
-3. **Interaction polish** — hover scale, click, and synopsis sync through the
-   WebGL pick path; section “popup” motion when a bubble activates.
-4. **Research data** — replace `src/lib/bubbles.js` stubs with
-   `../data/exports/{dotcom,housing,china_property,ai}/` per
-   `docs/research/frontend_integration.md`.
-5. **Responsive + a11y** — mobile timeline layout, keyboard focus, reduced
-   motion.
+## Still open (showcase)
+
+1. Screenshots + short demo video
+2. Problem / impact writeup for class docs
+3. Optional: arrow-key timeline nav

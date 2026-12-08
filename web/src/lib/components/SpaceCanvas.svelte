@@ -56,6 +56,7 @@
     } catch (err) {
       console.error(err)
       failed = true
+      document.body.classList.add('no-webgl')
       return
     }
 
@@ -63,6 +64,13 @@
 
     const onResize = () => scheduleMeasure()
     window.addEventListener('resize', onResize)
+
+    const onPointer = (e) => scene?.setPointer(e.clientX, e.clientY)
+    const onPointerOut = (e) => {
+      if (!e.relatedTarget) scene?.clearPointer()
+    }
+    window.addEventListener('pointermove', onPointer, { passive: true })
+    document.addEventListener('pointerout', onPointerOut)
 
     resizeObserver = new ResizeObserver(() => measureCssBubbles())
     const timeline = document.querySelector('.timeline')
@@ -75,6 +83,8 @@
 
     return () => {
       window.removeEventListener('resize', onResize)
+      window.removeEventListener('pointermove', onPointer)
+      document.removeEventListener('pointerout', onPointerOut)
       motionMedia?.removeEventListener('change', motionListener)
     }
   })
@@ -103,6 +113,7 @@
   })
 
   onDestroy(() => {
+    document.body.classList.remove('no-webgl')
     resizeObserver?.disconnect()
     scene?.destroy()
     scene = null
@@ -130,6 +141,8 @@
     <div class="nebula nebula-a"></div>
     <div class="nebula nebula-b"></div>
     <div class="nebula nebula-c"></div>
+    <div class="band"></div>
+    <div class="nebula nebula-d"></div>
     <div class="dust dust-a"></div>
     <div class="dust dust-b"></div>
     <div class="haze"></div>
@@ -219,6 +232,34 @@
     animation: pulse 22s ease-in-out infinite alternate;
   }
 
+  .nebula-d {
+    width: min(40vw, 26rem);
+    height: min(34vw, 22rem);
+    left: -6%;
+    bottom: -8%;
+    opacity: 0.6;
+    background:
+      radial-gradient(circle at 55% 45%, rgba(240, 110, 200, 0.4), transparent 60%),
+      radial-gradient(circle at 35% 60%, rgba(60, 190, 200, 0.25), transparent 65%);
+    animation: drift-b 64s ease-in-out infinite alternate;
+  }
+
+  /* Milky-way style band matching the WebGL star band (y = 0.3x). */
+  .band {
+    position: absolute;
+    left: -20%;
+    right: -20%;
+    top: 50%;
+    height: 34%;
+    transform: translateY(-50%) rotate(-16.7deg);
+    background:
+      radial-gradient(ellipse 50% 50% at 50% 50%, rgba(200, 160, 255, 0.16), transparent 70%),
+      radial-gradient(ellipse 22% 40% at 28% 52%, rgba(150, 110, 255, 0.18), transparent 70%),
+      radial-gradient(ellipse 18% 36% at 74% 46%, rgba(230, 140, 220, 0.12), transparent 70%);
+    filter: blur(28px);
+    mix-blend-mode: screen;
+  }
+
   .dust {
     position: absolute;
     inset: -10%;
@@ -275,7 +316,7 @@
     z-index: 2;
     pointer-events: none;
     mix-blend-mode: screen;
-    opacity: 0.7;
+    opacity: 0.5;
     background:
       radial-gradient(ellipse 55% 40% at 20% 25%, rgba(160, 90, 255, 0.28), transparent 70%),
       radial-gradient(ellipse 50% 35% at 80% 70%, rgba(130, 70, 220, 0.22), transparent 70%),

@@ -1,0 +1,93 @@
+{
+  "chart_id": "gdp_unemployment_change",
+  "chapter": "housing",
+  "title": "2007 \u2192 2009 economic impact by country",
+  "description": "Change in annual GDP growth rate and in unemployment rate, in percentage points.",
+  "type": "bar",
+  "x_axis": {
+    "name": "country",
+    "type": "nominal"
+  },
+  "y_axis": {
+    "name": "change",
+    "unit": "percentage points",
+    "type": "quantitative"
+  },
+  "series": [
+    {
+      "id": "gdp_growth",
+      "label": "GDP growth \u0394"
+    },
+    {
+      "id": "unemployment",
+      "label": "Unemployment \u0394"
+    }
+  ],
+  "observations": [
+    {
+      "series_id": "gdp_growth",
+      "x": "USA",
+      "y": -4.5803585406147995
+    },
+    {
+      "series_id": "unemployment",
+      "x": "USA",
+      "y": 4.632
+    },
+    {
+      "series_id": "gdp_growth",
+      "x": "GBR",
+      "y": -7.5183195280867405
+    },
+    {
+      "series_id": "unemployment",
+      "x": "GBR",
+      "y": 2.284
+    },
+    {
+      "series_id": "gdp_growth",
+      "x": "DEU",
+      "y": -8.43367193300924
+    },
+    {
+      "series_id": "unemployment",
+      "x": "DEU",
+      "y": -0.8519999999999994
+    },
+    {
+      "series_id": "gdp_growth",
+      "x": "FRA",
+      "y": -5.35503342065849
+    },
+    {
+      "series_id": "unemployment",
+      "x": "FRA",
+      "y": 1.1140000000000008
+    },
+    {
+      "series_id": "gdp_growth",
+      "x": "JPN",
+      "y": -7.66432026705217
+    },
+    {
+      "series_id": "unemployment",
+      "x": "JPN",
+      "y": 1.1799999999999997
+    },
+    {
+      "series_id": "gdp_growth",
+      "x": "ESP",
+      "y": -7.30163320106025
+    },
+    {
+      "series_id": "unemployment",
+      "x": "ESP",
+      "y": 9.625
+    }
+  ],
+  "sources": [
+    "worldbank"
+  ],
+  "methodology": "value_at(2009) - value_at(2007) for rate indicators.",
+  "last_updated": "2026-12-04T03:40:26Z"
+}

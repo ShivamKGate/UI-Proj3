@@ -1,0 +1,224 @@
+{
+  "chart_id": "nvda_revenue",
+  "chapter": "ai",
+  "title": "NVIDIA annual revenue (10-K)",
+  "description": "Annual revenue by company, drawn from SEC XBRL filings (10-K / 20-F).",
+  "type": "line",
+  "x_axis": {
+    "name": "fiscal_year_end",
+    "unit": "date",
+    "type": "temporal"
+  },
+  "y_axis": {
+    "name": "revenue",
+    "unit": "USD",
+    "type": "quantitative"
+  },
+  "frequency": "A",
+  "series": [
+    {
+      "id": "NVDA",
+      "label": "NVIDIA Corporation",
+      "unit": "USD"
+    }
+  ],
+  "observations": [
+    {
+      "series_id": "NVDA",
+      "x": "2008-01-27",
+      "y": 4097860000.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2009-01-25",
+      "y": 3424859000.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2010-01-31",
+      "y": 3326445000.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2011-01-30",
+      "y": 3543309000.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2012-01-29",
+      "y": 3997930000.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2013-01-27",
+      "y": 4280159000.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2014-01-26",
+      "y": 4130000000.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2015-01-25",
+      "y": 4682000000.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2016-01-31",
+      "y": 5010000000.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2017-01-29",
+      "y": 6910000000.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2018-01-28",
+      "y": 9714000000.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2019-01-27",
+      "y": 11716000000.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2020-01-26",
+      "y": 10918000000.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2021-01-31",
+      "y": 16675000000.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2022-01-30",
+      "y": 26914000000.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2023-01-29",
+      "y": 26974000000.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2024-01-28",
+      "y": 60922000000.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2025-01-26",
+      "y": 130497000000.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2026-01-25",
+      "y": 215938000000.0
+    }
+  ],
+  "animation_normalized": [
+    {
+      "series_id": "NVDA",
+      "x": "2008-01-27",
+      "y_norm": 0.003628283514506067
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2009-01-25",
+      "y_norm": 0.00046288170932196044
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2010-01-31",
+      "y_norm": 0.0
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2011-01-30",
+      "y_norm": 0.0010200010060600893
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2012-01-29",
+      "y_norm": 0.003158271430731975
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2013-01-27",
+      "y_norm": 0.004485711042374907
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2014-01-26",
+      "y_norm": 0.0037794512156218416
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2015-01-25",
+      "y_norm": 0.006375735316925743
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2016-01-31",
+      "y_norm": 0.007918454855381684
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2017-01-29",
+      "y_norm": 0.016854939986681344
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2018-01-28",
+      "y_norm": 0.030043310675188842
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2019-01-27",
+      "y_norm": 0.03945954395564249
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2020-01-26",
+      "y_norm": 0.03570622020049663
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2021-01-31",
+      "y_norm": 0.0627837701483346
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2022-01-30",
+      "y_norm": 0.11094201817958577
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2023-01-29",
+      "y_norm": 0.11122422297320576
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2024-01-28",
+      "y_norm": 0.2708956952033957
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2025-01-26",
+      "y_norm": 0.5981356704719083
+    },
+    {
+      "series_id": "NVDA",
+      "x": "2026-01-25",
+      "y_norm": 1.0
+    }
+  ],
+  "sources": [
+    "sec"
+  ],
+  "methodology": "Latest-filed value per fiscal_year_end from SEC companyfacts; concepts are coalesced across US-GAAP variants (see METRIC_PRIORITY).",
+  "last_updated": "2026-12-04T03:40:26Z"
+}

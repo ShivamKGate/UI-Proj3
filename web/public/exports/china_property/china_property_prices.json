@@ -1,0 +1,455 @@
+{
+  "chart_id": "china_property_prices",
+  "chapter": "china_property",
+  "title": "China residential property prices (BIS Selected)",
+  "description": "BIS selected residential property price index for China.",
+  "type": "line",
+  "x_axis": {
+    "name": "quarter",
+    "unit": "date",
+    "type": "temporal"
+  },
+  "y_axis": {
+    "name": "index",
+    "unit": "nominal index",
+    "type": "quantitative"
+  },
+  "series": [
+    {
+      "id": "china_rpp",
+      "label": "China RPP (BIS Selected)"
+    }
+  ],
+  "observations": [
+    {
+      "x": "2005-Q2",
+      "y": 75.8675,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2005-Q3",
+      "y": 77.0645,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2005-Q4",
+      "y": 77.9195,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2006-Q1",
+      "y": 78.005,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2006-Q2",
+      "y": 79.544,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2006-Q3",
+      "y": 80.855,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2006-Q4",
+      "y": 81.824,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2007-Q1",
+      "y": 82.1375,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2007-Q2",
+      "y": 84.218,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2007-Q3",
+      "y": 86.498,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2007-Q4",
+      "y": 89.1486,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2008-Q1",
+      "y": 89.8611,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2008-Q2",
+      "y": 90.8301,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2008-Q3",
+      "y": 91.2576,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2008-Q4",
+      "y": 90.7446,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2009-Q1",
+      "y": 89.6901,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2009-Q2",
+      "y": 90.4026,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2009-Q3",
+      "y": 92.3406,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2009-Q4",
+      "y": 94.7631,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2010-Q1",
+      "y": 97.7556,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2010-Q2",
+      "y": 100.0071,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2010-Q3",
+      "y": 100.3776,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2010-Q4",
+      "y": 101.8596,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2011-Q1",
+      "y": 103.5126,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2011-Q2",
+      "y": 104.2822,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2011-Q3",
+      "y": 104.4817,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2011-Q4",
+      "y": 104.1967,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2012-Q1",
+      "y": 103.6551,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2012-Q2",
+      "y": 103.1136,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2012-Q3",
+      "y": 103.2561,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2012-Q4",
+      "y": 103.6551,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2013-Q1",
+      "y": 105.5932,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2013-Q2",
+      "y": 108.5572,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2013-Q3",
+      "y": 111.0082,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2013-Q4",
+      "y": 113.0602,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2014-Q1",
+      "y": 114.2857,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2014-Q2",
+      "y": 114.3427,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2014-Q3",
+      "y": 111.7207,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2014-Q4",
+      "y": 109.1557,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2015-Q1",
+      "y": 107.8162,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2015-Q2",
+      "y": 107.5882,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2015-Q3",
+      "y": 108.2437,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2015-Q4",
+      "y": 108.8422,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2016-Q1",
+      "y": 111.5332,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2016-Q2",
+      "y": 113.8325,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2016-Q3",
+      "y": 116.4238,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2016-Q4",
+      "y": 119.1975,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2017-Q1",
+      "y": 120.6209,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2017-Q2",
+      "y": 122.9931,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2017-Q3",
+      "y": 124.38,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2017-Q4",
+      "y": 125.1464,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2018-Q1",
+      "y": 125.8764,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2018-Q2",
+      "y": 127.7012,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2018-Q3",
+      "y": 131.5698,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2018-Q4",
+      "y": 134.1611,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2019-Q1",
+      "y": 135.4384,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2019-Q2",
+      "y": 137.1538,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2019-Q3",
+      "y": 138.5041,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2019-Q4",
+      "y": 139.2341,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2020-Q1",
+      "y": 139.4895,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2020-Q2",
+      "y": 140.256,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2020-Q3",
+      "y": 141.5698,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2020-Q4",
+      "y": 142.4458,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2021-Q1",
+      "y": 143.7231,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2021-Q2",
+      "y": 145.402,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2021-Q3",
+      "y": 145.9129,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2021-Q4",
+      "y": 144.745,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2022-Q1",
+      "y": 143.5042,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2022-Q2",
+      "y": 142.2268,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2022-Q3",
+      "y": 141.1319,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2022-Q4",
+      "y": 139.3801,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2023-Q1",
+      "y": 138.6866,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2023-Q2",
+      "y": 138.4311,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2023-Q3",
+      "y": 136.6428,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2023-Q4",
+      "y": 134.1976,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2024-Q1",
+      "y": 131.5333,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2024-Q2",
+      "y": 128.2121,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2024-Q3",
+      "y": 124.9274,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2024-Q4",
+      "y": 122.7012,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2025-Q1",
+      "y": 121.6428,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2025-Q2",
+      "y": 120.0004,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2025-Q3",
+      "y": 118.0296,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2025-Q4",
+      "y": 115.6573,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2026-Q1",
+      "y": 113.9785,
+      "series_id": "china_rpp"
+    },
+    {
+      "x": "2026-Q2",
+      "y": 112.9201,
+      "series_id": "china_rpp"
+    }
+  ],
+  "sources": [
+    "bis"
+  ],
+  "methodology": "BIS WS_SPP filtered to China's nominal residential series.",
+  "last_updated": "2026-12-04T03:40:26Z"
+}

@@ -3,27 +3,17 @@
   import Header from './lib/components/Header.svelte'
   import SpaceCanvas from './lib/components/SpaceCanvas.svelte'
   import TimelineControls from './lib/components/TimelineControls.svelte'
-  import SynopsisPanel from './lib/components/SynopsisPanel.svelte'
   import Presentation from './lib/components/Presentation.svelte'
   import { BUBBLES, loadAllChapters } from './lib/bubbles.js'
 
   let bubbles = $state(BUBBLES)
-  let selectedId = $state(null)
   let hoveredId = $state(null)
   let mode = $state('home')
   let presentingId = $state(null)
 
-  const selected = $derived(
-    bubbles.find((bubble) => bubble.id === selectedId) ?? null,
-  )
-
   const presenting = $derived(
     bubbles.find((bubble) => bubble.id === presentingId) ?? null,
   )
-
-  function previewSelect(id) {
-    selectedId = selectedId === id ? null : id
-  }
 
   function setHover(id) {
     hoveredId = id
@@ -33,7 +23,7 @@
     const bubble = bubbles.find((b) => b.id === id)
     if (!bubble) return
     presentingId = id
-    selectedId = id
+    hoveredId = null
     mode = 'presenting'
     document.body.classList.add('presenting')
     window.scrollTo({ top: 0, behavior: 'instant' })
@@ -61,7 +51,7 @@
 <div class="app-shell" class:presenting={mode === 'presenting'}>
   <SpaceCanvas
     {bubbles}
-    {selectedId}
+    selectedId={null}
     {hoveredId}
     showSpheres={mode === 'home'}
     onhover={setHover}
@@ -73,14 +63,12 @@
     <main class="stage">
       <TimelineControls
         {bubbles}
-        {selectedId}
+        selectedId={null}
         {hoveredId}
         onselect={startPresentation}
-        onpreview={previewSelect}
         onhover={setHover}
       />
     </main>
-    <SynopsisPanel bubble={selected} />
   {:else if presenting}
     <Presentation bubble={presenting} onexit={endPresentation} />
   {/if}

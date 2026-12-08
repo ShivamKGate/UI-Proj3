@@ -1,150 +1,142 @@
 <script>
-  let { bubble = null } = $props()
+  /** placement: which side of the rail the card sits on */
+  let { bubble, placement = 'above' } = $props()
 </script>
 
-<aside class="panel" class:active={!!bubble} aria-live="polite">
-  {#if bubble}
-    <p class="kicker">Bubble {bubble.index}</p>
-    <h2>{bubble.title ?? bubble.label}</h2>
-    <p class="year">{bubble.year}</p>
-    {#if bubble.subtitle && bubble.subtitle !== bubble.year}
-      <p class="subtitle">{bubble.subtitle}</p>
-    {/if}
-    <p class="body">{bubble.synopsis}</p>
-    {#if bubble.sections?.length}
-      <ol class="sections">
-        {#each bubble.sections as section (section.id)}
-          <li>{section.heading}</li>
-        {/each}
-      </ol>
-    {/if}
-  {:else}
-    <p class="kicker">Timeline</p>
-    <h2>Select a bubble</h2>
-    <p class="body">
-      Four economic bubbles sit on one timeline. Choose a section to read its
-      synopsis.
-    </p>
-  {/if}
+<aside class="card" class:below={placement === 'below'} aria-live="polite">
+  <div class="top">
+    <span class="kicker">Bubble {bubble.index}</span>
+    <span class="year">{bubble.year}</span>
+  </div>
+  <h3>{bubble.title ?? bubble.label}</h3>
+  <p class="body">{bubble.synopsis}</p>
+  <p class="hint">Click to open the story</p>
+  <span class="caret" aria-hidden="true"></span>
 </aside>
 
 <style>
-  .panel {
-    position: absolute;
-    right: 1.5rem;
-    bottom: 1.25rem;
-    z-index: 5;
-    pointer-events: auto;
-    width: min(22rem, calc(100% - 3rem));
+  .card {
+    position: relative;
     margin: 0;
-    padding: 1rem 1.1rem 1.15rem;
-    border: 1px solid rgba(232, 238, 248, 0.12);
-    background: rgba(8, 12, 22, 0.55);
-    backdrop-filter: blur(10px);
-    opacity: 0.92;
-    transform: translateY(0);
-    transition:
-      transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
-      opacity 320ms ease,
-      border-color 320ms ease;
-  }
-
-  .panel.active {
-    opacity: 1;
-    border-color: rgba(200, 160, 255, 0.28);
+    padding: 0.95rem 1.05rem 1rem;
+    border: 1px solid rgba(220, 205, 255, 0.2);
+    border-radius: 0.9rem;
+    background:
+      linear-gradient(160deg, rgba(40, 28, 72, 0.62), rgba(12, 12, 28, 0.5)),
+      rgba(8, 10, 22, 0.4);
+    backdrop-filter: blur(16px) saturate(1.2);
+    -webkit-backdrop-filter: blur(16px) saturate(1.2);
     box-shadow:
-      0 0 0 1px rgba(180, 140, 255, 0.12),
-      0 18px 40px rgba(60, 20, 100, 0.25);
-    animation: popIn 360ms cubic-bezier(0.22, 1, 0.36, 1);
+      inset 0 1px 0 rgba(255, 255, 255, 0.07),
+      0 18px 40px rgba(20, 8, 50, 0.4);
+    transform-origin: 50% 100%;
+    animation: pop-up 320ms cubic-bezier(0.22, 1, 0.36, 1);
   }
 
-  @keyframes popIn {
+  .card.below {
+    transform-origin: 50% 0%;
+    animation-name: pop-down;
+  }
+
+  @keyframes pop-up {
     from {
-      transform: translateY(6px);
       opacity: 0;
+      transform: translateY(10px) scale(0.96);
     }
     to {
-      transform: translateY(0);
       opacity: 1;
+      transform: none;
     }
+  }
+
+  @keyframes pop-down {
+    from {
+      opacity: 0;
+      transform: translateY(-10px) scale(0.96);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.75rem;
+    margin-bottom: 0.35rem;
   }
 
   .kicker {
-    margin: 0 0 0.35rem;
-    font-size: 0.7rem;
-    letter-spacing: 0.12em;
+    font-size: 0.64rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
     text-transform: uppercase;
-    color: var(--accent);
-  }
-
-  h2 {
-    margin: 0;
-    font-size: 1.15rem;
-    font-weight: 600;
+    color: #c9b2ff;
   }
 
   .year {
-    margin: 0.25rem 0 0.2rem;
-    font-size: 0.8rem;
+    font-size: 0.72rem;
     color: var(--text-muted);
+    font-variant-numeric: tabular-nums;
   }
 
-  .subtitle {
-    margin: 0 0 0.6rem;
-    font-size: 0.75rem;
-    letter-spacing: 0.02em;
-    color: rgba(200, 180, 255, 0.72);
+  h3 {
+    margin: 0 0 0.4rem;
+    font-family: var(--font-display);
+    font-size: 1.12rem;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    line-height: 1.25;
   }
 
   .body {
     margin: 0;
-    font-size: 0.92rem;
-    line-height: 1.45;
-    color: rgba(232, 238, 248, 0.88);
+    font-size: 0.82rem;
+    line-height: 1.5;
+    color: rgba(228, 232, 245, 0.82);
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
 
-  .sections {
-    list-style: decimal inside;
-    margin: 0.75rem 0 0;
-    padding: 0;
-    font-size: 0.78rem;
-    line-height: 1.55;
-    color: rgba(210, 220, 240, 0.75);
-    display: grid;
-    gap: 0.1rem;
+  .hint {
+    margin: 0.6rem 0 0;
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
+    color: rgba(160, 225, 205, 0.72);
   }
 
-  .sections li::marker {
-    color: rgba(180, 140, 255, 0.7);
-    font-size: 0.72rem;
+  .caret {
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
+    width: 10px;
+    height: 10px;
+    background: rgba(22, 18, 44, 0.9);
+    border-right: 1px solid rgba(220, 205, 255, 0.2);
+    border-bottom: 1px solid rgba(220, 205, 255, 0.2);
+    transform: translateX(-50%) rotate(45deg);
+  }
+
+  .card.below .caret {
+    top: -6px;
+    bottom: auto;
+    transform: translateX(-50%) rotate(225deg);
   }
 
   @media (max-width: 720px) {
-    .panel {
-      right: 0.75rem;
-      bottom: 0.75rem;
-      width: min(20rem, calc(100% - 1.5rem));
-      padding: 0.75rem 0.85rem 0.9rem;
-    }
-
-    h2 {
-      font-size: 1rem;
-    }
-
-    .body {
-      font-size: 0.82rem;
-    }
-
-    .sections {
-      font-size: 0.72rem;
+    .caret {
+      display: none;
     }
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .panel,
-    .panel.active {
+    .card {
       animation: none;
-      transition: none;
     }
   }
 </style>

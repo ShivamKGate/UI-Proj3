@@ -43,15 +43,27 @@
   /** Overall hero fade — first viewport worth of scroll. */
   const heroFade = $derived(Math.max(0, Math.min(1, scrollY / Math.max(vh * 0.6, 1))))
 
+  async function loadChart(chartId) {
+    const exportsBase = `${import.meta.env.BASE_URL}exports`
+    const paths = [
+      `${exportsBase}/${bubble.id}/${chartId}.json`,
+      `${exportsBase}/comparison/${chartId}.json`,
+    ]
+    for (const path of paths) {
+      try {
+        const res = await fetch(path)
+        if (res.ok) return await res.json()
+      } catch {
+        // try next path
+      }
+    }
+    return null
+  }
+
   onMount(() => {
     const uniqueCharts = Array.from(new Set(sections.map((s) => s.chart)))
     Promise.all(
-      uniqueCharts.map((id) =>
-        fetch(`/exports/${bubble.id}/${id}.json`)
-          .then((r) => (r.ok ? r.json() : null))
-          .catch(() => null)
-          .then((data) => [id, data]),
-      ),
+      uniqueCharts.map(async (id) => [id, await loadChart(id)]),
     ).then((pairs) => {
       const next = {}
       for (const [id, data] of pairs) next[id] = data

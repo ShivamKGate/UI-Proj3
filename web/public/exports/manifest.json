@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-04T03:40:26Z",
+  "total_files": 30,
+  "total_bytes": 9253326,
+  "entries": [
+    {
+      "path": "ai/ai_model_compute_over_time.json",
+      "size_bytes": 113832
+    },
+    {
+      "path": "ai/chapter.json",
+      "size_bytes": 1553
+    },
+    {
+      "path": "ai/hyperscaler_capex.json",
+      "size_bytes": 17020
+    },
+    {
+      "path": "ai/hyperscaler_capex_to_revenue.json",
+      "size_bytes": 17588
+    },
+    {
+      "path": "ai/hyperscaler_fcf.json",
+      "size_bytes": 16267
+    },
+    {
+      "path": "ai/nvda_revenue.json",
+      "size_bytes": 4390
+    },
+    {
+      "path": "ai/timeline.json",
+      "size_bytes": 13269
+    },
+    {
+      "path": "china_property/chapter.json",
+      "size_bytes": 1207
+    },
+    {
+      "path": "china_property/china_credit_gap.json",
+      "size_bytes": 12116
+    },
+    {
+      "path": "china_property/china_property_prices.json",
+      "size_bytes": 8048
+    },
+    {
+      "path": "china_property/timeline.json",
+      "size_bytes": 12781
+    },
+    {
+      "path": "companies.json",
+      "size_bytes": 4264
+    },
+    {
+      "path": "comparison/normalized_boom_comparison.json",
+      "size_bytes": 2841683
+    },
+    {
+      "path": "countries.json",
+      "size_bytes": 83602
+    },
+    {
+      "path": "dotcom/chapter.json",
+      "size_bytes": 1230
+    },
+    {
+      "path": "dotcom/corporate_revenue_dotcom.json",
+      "size_bytes": 17432
+    },
+    {
+      "path": "dotcom/nasdaq_drawdown.json",
+      "size_bytes": 2591834
+    },
+    {
+      "path": "dotcom/nasdaq_rolling_vol.json",
+      "size_bytes": 1411931
+    },
+    {
+      "path": "dotcom/nasdaq_vs_fed_funds.json",
+      "size_bytes": 1485670
+    },
+    {
+      "path": "dotcom/timeline.json",
+      "size_bytes": 15016
+    },
+    {
+      "path": "housing/bank_leverage_pre_crisis.json",
+      "size_bytes": 9909
+    },
+    {
+      "path": "housing/case_shiller_index.json",
+      "size_bytes": 43480
+    },
+    {
+      "path": "housing/chapter.json",
+      "size_bytes": 1311
+    },
+    {
+      "path": "housing/fed_balance_sheet.json",
+      "size_bytes": 109249
+    },
+    {
+      "path": "housing/fed_funds_and_mortgage.json",
+      "size_bytes": 383464
+    },
+    {
+      "path": "housing/gdp_unemployment_change.json",
+      "size_bytes": 1853
+    },
+    {
+      "path": "housing/mortgage_delinquencies.json",
+      "size_bytes": 13243
+    },
+    {
+      "path": "housing/timeline.json",
+      "size_bytes": 15231
+    },
+    {
+      "path": "manifest.json",
+      "size_bytes": 2556
+    },
+    {
+      "path": "sources.json",
+      "size_bytes": 2297
+    }
+  ]
+}

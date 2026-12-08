@@ -1,0 +1,41 @@
+{
+  "chapter": "dotcom",
+  "generated_at": "2026-12-04T03:40:25Z",
+  "title": "The Dot-Com Bubble",
+  "subtitle": "1995\u20132004",
+  "period": {
+    "start": "1995-01-01",
+    "end": "2004-12-31"
+  },
+  "intro": "Between 1995 and 2000, the NASDAQ Composite rose nearly ninefold as investors capitalised the internet's imagined future. By October 2002 that same index had surrendered three-quarters of its peak \u2014 a seventy-seven percent drawdown that erased roughly $5 trillion of market value. Here we rebuild the arithmetic.",
+  "sections": [
+    {
+      "id": "formation",
+      "heading": "A new medium arrives",
+      "chart": "nasdaq_vs_fed_funds"
+    },
+    {
+      "id": "expansion",
+      "heading": "Capital rushes in",
+      "chart": "corporate_revenue_dotcom"
+    },
+    {
+      "id": "warning",
+      "heading": "Signals that were there",
+      "chart": "nasdaq_rolling_vol"
+    },
+    {
+      "id": "collapse",
+      "heading": "The 77% retrace",
+      "chart": "nasdaq_drawdown"
+    },
+    {
+      "id": "recovery",
+      "heading": "Thirteen years to new highs",
+      "chart": "nasdaq_vs_fed_funds"
+    }
+  ],
+  "caveats": [
+    "BAMLH0A0HYM2 is restricted to recent history on the free FRED endpoint."
+  ]
+}

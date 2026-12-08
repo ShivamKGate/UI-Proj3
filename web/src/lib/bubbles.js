@@ -55,7 +55,9 @@ function formatPeriod(period) {
  */
 export async function loadChapter(bubble) {
   try {
-    const res = await fetch(`/exports/${bubble.id}/chapter.json`)
+    const res = await fetch(
+      `${import.meta.env.BASE_URL}exports/${bubble.id}/chapter.json`,
+    )
     if (!res.ok) return bubble
     const chapter = await res.json()
     return {

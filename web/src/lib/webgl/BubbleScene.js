@@ -21,6 +21,7 @@ const EYE = [0, 0.15, 7.5]
 const TARGET = [0, -0.15, 0]
 const UP = [0, 1, 0]
 const FOV = Math.PI / 5.2
+const KEY_LIGHT = [-0.55, 0.72, 0.6]
 
 function fallbackLayout() {
   const xs = [-3.2, -1.05, 1.05, 3.2]
@@ -30,13 +31,25 @@ function fallbackLayout() {
     y: bubble.side === 'above' ? 1.05 : -1.05,
     z: 0,
     radius: 0.78,
-    color: [0.58, 0.74, 0.96],
+    phase: i * 1.7,
     scale: 1,
+    scaleV: 0,
+    wob: 0.006,
+    wobV: 0,
+    poke: 0,
+    pokeTarget: 0,
+    pokeDir: [0, 0, 1],
+    hover: 0,
+    wasHovered: false,
   }))
 }
 
 function lerp(a, b, t) {
   return a + (b - a) * t
+}
+
+function clamp(v, lo, hi) {
+  return Math.min(hi, Math.max(lo, v))
 }
 
 /**
@@ -63,7 +76,7 @@ export class BubbleScene {
     this.gl = canvas.getContext('webgl', {
       alpha: true,
       antialias: true,
-      premultipliedAlpha: false,
+      premultipliedAlpha: true,
     })
     if (!this.gl) {
       throw new Error('WebGL is not available in this browser.')
@@ -77,6 +90,7 @@ export class BubbleScene {
     this.showSpheres = true
     this.reducedMotion = false
 
+    this._pointerPx = null
     this._raf = 0
     this._running = false
     this._startTime = performance.now()
@@ -98,24 +112,33 @@ export class BubbleScene {
       'uView',
       'uProjection',
       'uCameraPos',
-      'uBaseColor',
       'uAlpha',
-      'uAmbient',
       'uDirLightDir',
-      'uDirLightColor',
       'uShininess',
       'uSpecularScale',
       'uTime',
       'uIridescence',
+      'uWobble',
+      'uPoke',
+      'uPokeDir',
+      'uPhase',
+      'uHover',
+      'uBackFace',
     ])
-    this.starUniforms = getUniforms(gl, this.starProgram, ['uView', 'uProjection'])
+    this.starUniforms = getUniforms(gl, this.starProgram, [
+      'uView',
+      'uProjection',
+      'uTime',
+      'uPixelRatio',
+    ])
 
     this.aBubblePos = gl.getAttribLocation(this.bubbleProgram, 'aPosition')
     this.aBubbleNormal = gl.getAttribLocation(this.bubbleProgram, 'aNormal')
     this.aStarPos = gl.getAttribLocation(this.starProgram, 'aPosition')
     this.aStarSize = gl.getAttribLocation(this.starProgram, 'aSize')
+    this.aStarSeed = gl.getAttribLocation(this.starProgram, 'aSeed')
 
-    const sphere = createSphere(32, 48)
+    const sphere = createSphere(48, 64)
     this.sphereIndexCount = sphere.indexCount
 
     this.sphereBuffer = gl.createBuffer()
@@ -126,7 +149,7 @@ export class BubbleScene {
     gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, this.sphereIndexBuffer)
     gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, sphere.indices, gl.STATIC_DRAW)
 
-    const stars = createStarField(1100, 20)
+    const stars = createStarField(3400, EYE[2], Math.tan(FOV / 2))
     this.starCount = stars.count
     this.starBuffer = gl.createBuffer()
     gl.bindBuffer(gl.ARRAY_BUFFER, this.starBuffer)
@@ -135,7 +158,8 @@ export class BubbleScene {
     gl.enable(gl.DEPTH_TEST)
     gl.depthFunc(gl.LEQUAL)
     gl.enable(gl.BLEND)
-    gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA)
+    // Shaders output premultiplied color, matching the premultiplied canvas.
+    gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA)
     gl.clearColor(0, 0, 0, 0)
   }
 
@@ -144,7 +168,7 @@ export class BubbleScene {
     this._running = true
     const tick = () => {
       if (!this._running) return
-      this._updateScales()
+      this._updatePhysics()
       this.draw()
       this._raf = requestAnimationFrame(tick)
     }
@@ -201,6 +225,42 @@ export class BubbleScene {
         bubble.radius = Math.max(0.1, Math.hypot(edge[0] - world[0], edge[1] - world[1]))
       }
     }
+  }
+
+  /**
+   * setting pointer position and calculating the speed of the pointer
+   */
+  setPointer(clientX, clientY) {
+    const prev = this._pointerPx
+    const speed = prev ? Math.hypot(clientX - prev[0], clientY - prev[1]) : 0
+    this._pointerPx = [clientX, clientY]
+    if (this.reducedMotion) return
+
+    const world = screenToPlaneZ0(clientX, clientY, this.canvas)
+    if (!world) return
+
+    for (const bubble of this.bubbles) {
+      const r = bubble.radius * bubble.scale
+      const dx = (world[0] - bubble.x) / r
+      const dy = (world[1] - bubble.y) / r
+      const dist = Math.hypot(dx, dy)
+
+      if (dist < 1.4) {
+        bubble.wobV += Math.min(speed * 0.00025, 0.012) * (1.4 - dist)
+      }
+      if (dist < 1.1) {
+        const len = Math.hypot(dx, dy, 0.9)
+        bubble.pokeDir = [dx / len, dy / len, 0.9 / len]
+        bubble.pokeTarget = 0.05 * clamp(1.4 - dist, 0, 1)
+      } else {
+        bubble.pokeTarget = 0
+      }
+    }
+  }
+
+  clearPointer() {
+    this._pointerPx = null
+    for (const bubble of this.bubbles) bubble.pokeTarget = 0
   }
 
   /**
@@ -268,14 +328,43 @@ export class BubbleScene {
     return this.uiHoveredId ?? this.hoveredId
   }
 
-  _updateScales() {
+  /**
+   * damped springs per bubble: scale pops with a small overshoot on hover,
+   * wobble amplitude rings and settles, poke eases toward the cursor dent.
+   */
+  _updatePhysics() {
     const hoverId = this._activeHoverId()
-    const smoothing = this.reducedMotion ? 1 : 0.14
     for (const bubble of this.bubbles) {
-      let target = 1
-      if (bubble.id === this.selectedId) target = 1.18
-      else if (bubble.id === hoverId) target = 1.1
-      bubble.scale = lerp(bubble.scale, target, smoothing)
+      const hovered = bubble.id === hoverId
+      const selected = bubble.id === this.selectedId
+      const targetScale = selected ? 1.12 : hovered ? 1.07 : 1
+
+      if (this.reducedMotion) {
+        bubble.scale = targetScale
+        bubble.wob = 0
+        bubble.poke = 0
+        bubble.hover = hovered ? 1 : 0
+        bubble.wasHovered = hovered
+        continue
+      }
+
+      if (hovered && !bubble.wasHovered) {
+        bubble.wobV += 0.028
+        bubble.scaleV += 0.035
+      }
+      bubble.wasHovered = hovered
+
+      bubble.scaleV += (targetScale - bubble.scale) * 0.12
+      bubble.scaleV *= 0.8
+      bubble.scale += bubble.scaleV
+
+      const targetWob = hovered ? 0.018 : 0.006
+      bubble.wobV += (targetWob - bubble.wob) * 0.06
+      bubble.wobV *= 0.9
+      bubble.wob = clamp(bubble.wob + bubble.wobV, -0.08, 0.08)
+
+      bubble.poke = lerp(bubble.poke, hovered ? bubble.pokeTarget : 0, 0.12)
+      bubble.hover = lerp(bubble.hover, hovered ? 1 : 0, 0.12)
     }
   }
 
@@ -289,39 +378,46 @@ export class BubbleScene {
     const aspect = canvas.width / Math.max(canvas.height, 1)
     const proj = perspective(FOV, aspect, 0.1, 80)
     const view = lookAt(EYE, TARGET, UP)
+    const time = this.reducedMotion ? 0 : (performance.now() - this._startTime) / 1000
 
-    this._drawStars(view, proj)
-    if (this.showSpheres) this._drawBubbles(view, proj)
+    this._drawStars(view, proj, time)
+    if (this.showSpheres) this._drawBubbles(view, proj, time)
   }
 
-  _drawStars(view, proj) {
+  _drawStars(view, proj, time) {
     const gl = this.gl
     gl.useProgram(this.starProgram)
     gl.uniformMatrix4fv(this.starUniforms.uView, false, view)
     gl.uniformMatrix4fv(this.starUniforms.uProjection, false, proj)
+    gl.uniform1f(this.starUniforms.uTime, time)
+    gl.uniform1f(this.starUniforms.uPixelRatio, Math.min(window.devicePixelRatio || 1, 2))
 
+    const stride = 20
     gl.bindBuffer(gl.ARRAY_BUFFER, this.starBuffer)
     gl.enableVertexAttribArray(this.aStarPos)
-    gl.vertexAttribPointer(this.aStarPos, 3, gl.FLOAT, false, 16, 0)
+    gl.vertexAttribPointer(this.aStarPos, 3, gl.FLOAT, false, stride, 0)
     gl.enableVertexAttribArray(this.aStarSize)
-    gl.vertexAttribPointer(this.aStarSize, 1, gl.FLOAT, false, 16, 12)
+    gl.vertexAttribPointer(this.aStarSize, 1, gl.FLOAT, false, stride, 12)
+    gl.enableVertexAttribArray(this.aStarSeed)
+    gl.vertexAttribPointer(this.aStarSeed, 1, gl.FLOAT, false, stride, 16)
 
     gl.depthMask(false)
     gl.drawArrays(gl.POINTS, 0, this.starCount)
     gl.depthMask(true)
+
+    gl.disableVertexAttribArray(this.aStarSeed)
   }
 
-  _drawBubbles(view, proj) {
+  _drawBubbles(view, proj, time) {
     const gl = this.gl
-    const hoverId = this._activeHoverId()
-    const time = this.reducedMotion ? 0 : (performance.now() - this._startTime) / 1000
+    const u = this.bubbleUniforms
 
     gl.useProgram(this.bubbleProgram)
-    gl.uniformMatrix4fv(this.bubbleUniforms.uView, false, view)
-    gl.uniformMatrix4fv(this.bubbleUniforms.uProjection, false, proj)
-    gl.uniform3fv(this.bubbleUniforms.uCameraPos, EYE)
-    gl.uniform3fv(this.bubbleUniforms.uDirLightDir, [0.45, 0.85, 0.35])
-    gl.uniform1f(this.bubbleUniforms.uTime, time)
+    gl.uniformMatrix4fv(u.uView, false, view)
+    gl.uniformMatrix4fv(u.uProjection, false, proj)
+    gl.uniform3fv(u.uCameraPos, EYE)
+    gl.uniform3fv(u.uDirLightDir, KEY_LIGHT)
+    gl.uniform1f(u.uTime, time)
 
     const stride = 24
     gl.bindBuffer(gl.ARRAY_BUFFER, this.sphereBuffer)
@@ -331,52 +427,32 @@ export class BubbleScene {
     gl.enableVertexAttribArray(this.aBubbleNormal)
     gl.vertexAttribPointer(this.aBubbleNormal, 3, gl.FLOAT, false, stride, 12)
 
+    gl.enable(gl.CULL_FACE)
+    gl.depthMask(false)
+
     for (const pass of ['back', 'front']) {
-      if (pass === 'back') {
-        gl.cullFace(gl.FRONT)
-        gl.enable(gl.CULL_FACE)
-        gl.depthMask(false)
-      } else {
-        gl.cullFace(gl.BACK)
-        gl.depthMask(true)
-      }
+      gl.cullFace(pass === 'back' ? gl.FRONT : gl.BACK)
+      gl.uniform1f(u.uBackFace, pass === 'back' ? 1 : 0)
 
       for (const bubble of this.bubbles) {
-        const isSelected = bubble.id === this.selectedId
-        const isHovered = bubble.id === hoverId
         const r = bubble.radius * bubble.scale
-
-        const color = isSelected
-          ? [0.78, 0.9, 1.0]
-          : isHovered
-            ? [0.72, 0.86, 1.0]
-            : bubble.color
-
-        const ambient = isSelected
-          ? [0.3, 0.36, 0.5]
-          : isHovered
-            ? [0.26, 0.32, 0.44]
-            : [0.2, 0.24, 0.34]
-
-        const light = isSelected || isHovered ? [0.95, 0.96, 1.0] : [0.78, 0.82, 0.95]
-        const alpha = isSelected ? 0.4 : isHovered ? 0.34 : 0.26
-        const shininess = isSelected ? 80 : isHovered ? 70 : 60
-        const specular = isSelected ? 1.25 : isHovered ? 1.1 : 0.9
-        const iridescence = isSelected ? 1.15 : isHovered ? 1.0 : 0.85
+        const h = bubble.hover
 
         const model = multiply(
           translation(bubble.x, bubble.y, bubble.z),
           scaling(r, r, r),
         )
 
-        gl.uniformMatrix4fv(this.bubbleUniforms.uModel, false, model)
-        gl.uniform3fv(this.bubbleUniforms.uBaseColor, color)
-        gl.uniform3fv(this.bubbleUniforms.uAmbient, ambient)
-        gl.uniform3fv(this.bubbleUniforms.uDirLightColor, light)
-        gl.uniform1f(this.bubbleUniforms.uAlpha, alpha)
-        gl.uniform1f(this.bubbleUniforms.uShininess, shininess)
-        gl.uniform1f(this.bubbleUniforms.uSpecularScale, specular)
-        gl.uniform1f(this.bubbleUniforms.uIridescence, iridescence)
+        gl.uniformMatrix4fv(u.uModel, false, model)
+        gl.uniform1f(u.uAlpha, 0.025 + h * 0.02)
+        gl.uniform1f(u.uShininess, 110)
+        gl.uniform1f(u.uSpecularScale, 1.0 + h * 0.35)
+        gl.uniform1f(u.uIridescence, 0.9 + h * 0.35)
+        gl.uniform1f(u.uWobble, bubble.wob)
+        gl.uniform1f(u.uPoke, bubble.poke)
+        gl.uniform3fv(u.uPokeDir, bubble.pokeDir)
+        gl.uniform1f(u.uPhase, bubble.phase)
+        gl.uniform1f(u.uHover, h)
         gl.drawElements(gl.TRIANGLES, this.sphereIndexCount, gl.UNSIGNED_SHORT, 0)
       }
     }

@@ -1,0 +1,75 @@
+{
+  "generated_at": "2026-12-04T03:40:25Z",
+  "sources": {
+    "fred": {
+      "name": "FRED, Federal Reserve Bank of St. Louis",
+      "url": "https://fred.stlouisfed.org/",
+      "license": "FRED Terms of Use (attribution required)"
+    },
+    "sec": {
+      "name": "SEC EDGAR / data.sec.gov",
+      "url": "https://data.sec.gov/",
+      "license": "Public Domain (US government work)"
+    },
+    "worldbank": {
+      "name": "World Bank Open Data",
+      "url": "https://data.worldbank.org/",
+      "license": "CC BY 4.0"
+    },
+    "bis": {
+      "name": "Bank for International Settlements",
+      "url": "https://data.bis.org/",
+      "license": "Free for non-commercial use with attribution"
+    },
+    "epoch_ai": {
+      "name": "Epoch AI",
+      "url": "https://epoch.ai/data",
+      "license": "CC BY 4.0"
+    },
+    "hkexnews": {
+      "name": "Hong Kong Exchanges and Clearing \u2014 HKEXnews",
+      "url": "https://www.hkexnews.hk/",
+      "license": "Publicly accessible; redistribution restricted (URL references only)"
+    },
+    "fcic": {
+      "name": "Financial Crisis Inquiry Commission Report",
+      "url": "https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf",
+      "license": "Public Domain (US government work)"
+    },
+    "federal_reserve": {
+      "name": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/",
+      "license": "Public Domain (US government work)"
+    },
+    "treasury": {
+      "name": "U.S. Department of the Treasury",
+      "url": "https://home.treasury.gov/",
+      "license": "Public Domain (US government work)"
+    },
+    "imf": {
+      "name": "International Monetary Fund",
+      "url": "https://www.imf.org/",
+      "license": "Attribution; see IMF data policy"
+    },
+    "pboc": {
+      "name": "People's Bank of China",
+      "url": "http://www.pbc.gov.cn/en/",
+      "license": "Attribution (official source)"
+    },
+    "openai": {
+      "name": "OpenAI",
+      "url": "https://openai.com/",
+      "license": "Attribution"
+    },
+    "microsoft": {
+      "name": "Microsoft Corporation",
+      "url": "https://news.microsoft.com/",
+      "license": "Attribution"
+    },
+    "arxiv": {
+      "name": "arXiv",
+      "url": "https://arxiv.org/",
+      "license": "arXiv perpetual non-exclusive licence"
+    }
+  }
+}

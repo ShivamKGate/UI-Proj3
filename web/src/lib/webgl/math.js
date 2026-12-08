@@ -99,6 +99,30 @@ export function screenRay(clientX, clientY, canvas, eye, target, up, fovY) {
 }
 
 /**
+ * Cubic Bézier (degree 3)
+ * B(t) = (1-t)³ P0 + 3(1-t)² t P1 + 3(1-t) t² P2 + t³ P3
+ * @param {number[]} p0
+ * @param {number[]} p1
+ * @param {number[]} p2
+ * @param {number[]} p3
+ * @param {number} t in [0, 1]
+ */
+export function cubicBezier(p0, p1, p2, p3, t) {
+  const u = 1 - t
+  const uu = u * u
+  const tt = t * t
+  const a = uu * u // (1-t)^3
+  const b = 3 * uu * t // 3(1-t)^2 t
+  const c = 3 * u * tt // 3(1-t) t^2
+  const d = tt * t // t^3
+  return [
+    a * p0[0] + b * p1[0] + c * p2[0] + d * p3[0],
+    a * p0[1] + b * p1[1] + c * p2[1] + d * p3[1],
+    a * p0[2] + b * p1[2] + c * p2[2] + d * p3[2],
+  ]
+}
+
+/**
  * ray–sphere quadratic hit, returning nearest positive t or null
  * ray: O + tD with |D| = 1, sphere center C, radius r
  */

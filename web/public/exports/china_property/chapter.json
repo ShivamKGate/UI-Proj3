@@ -1,0 +1,41 @@
+{
+  "chapter": "china_property",
+  "generated_at": "2026-12-04T03:40:26Z",
+  "title": "China's Property Reckoning",
+  "subtitle": "2005\u2013present",
+  "period": {
+    "start": "2005-01-01",
+    "end": null
+  },
+  "intro": "China's real-estate sector drove roughly a quarter of national GDP at its peak. 'Three Red Lines' met Evergrande in late 2020; by 2024 Hong Kong's High Court had ordered the largest developer in the world wound up.",
+  "sections": [
+    {
+      "id": "formation",
+      "heading": "Infrastructure after 2008",
+      "chart": "china_credit_gap"
+    },
+    {
+      "id": "expansion",
+      "heading": "Developer leverage",
+      "chart": "china_property_prices"
+    },
+    {
+      "id": "warning",
+      "heading": "Three red lines",
+      "chart": "china_credit_gap"
+    },
+    {
+      "id": "trigger",
+      "heading": "Evergrande and the cascade",
+      "chart": "china_property_prices"
+    },
+    {
+      "id": "current",
+      "heading": "A shrinking developer sector",
+      "chart": "china_property_prices"
+    }
+  ],
+  "caveats": [
+    "NBS China blocks non-domestic traffic; macro aggregates rely on World Bank and BIS. HKEXnews URLs are referenced, not redistributed."
+  ]
+}

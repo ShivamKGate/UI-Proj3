@@ -8,8 +8,8 @@
   --line: rgba(232, 238, 248, 0.28);
   --bubble-fill: rgba(180, 210, 255, 0.08);
   --bubble-stroke: rgba(180, 220, 255, 0.45);
-  --font-display: "Segoe UI", "Helvetica Neue", sans-serif;
-  --font-body: "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-display: "Outfit", "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-body: "Inter", "Segoe UI", "Helvetica Neue", sans-serif;
 }
 
 *,
@@ -25,6 +25,9 @@ body {
   background: var(--bg-deep);
   color: var(--text);
   font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 body {

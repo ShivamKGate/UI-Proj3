@@ -1,21 +1,14 @@
 <script>
   import { BUBBLES } from '../bubbles.js'
+  import SynopsisPanel from './SynopsisPanel.svelte'
 
   let {
     bubbles = BUBBLES,
     selectedId = null,
     hoveredId = null,
     onselect = () => {},
-    onpreview = () => {},
     onhover = () => {},
   } = $props()
-
-  function handleClick(id) {
-    // Light up the synopsis immediately, then launch the presentation on the
-    // next frame so users briefly see the sphere "catch" before it zooms out.
-    onpreview(id)
-    requestAnimationFrame(() => onselect(id))
-  }
 </script>
 
 <section class="timeline" aria-label="Bubble timeline">
@@ -32,8 +25,6 @@
         <button
           type="button"
           class="bubble"
-          class:active={selectedId === bubble.id}
-          class:hovered={hoveredId === bubble.id}
           aria-pressed={selectedId === bubble.id}
           aria-label={`Bubble ${bubble.index}: ${bubble.label}`}
           data-bubble-id={bubble.id}
@@ -41,10 +32,8 @@
           onpointerleave={() => onhover(null)}
           onfocus={() => onhover(bubble.id)}
           onblur={() => onhover(null)}
-          onclick={() => handleClick(bubble.id)}
+          onclick={() => onselect(bubble.id)}
         >
-          <span class="shine" aria-hidden="true"></span>
-          <span class="rim" aria-hidden="true"></span>
           <span class="index">{bubble.index}</span>
         </button>
         <span class="tick" aria-hidden="true"></span>
@@ -52,6 +41,15 @@
           <strong>{bubble.label}</strong>
           <small>{bubble.year}</small>
         </span>
+
+        {#if hoveredId === bubble.id}
+          <div class="card-slot">
+            <SynopsisPanel
+              {bubble}
+              placement={bubble.side === 'below' ? 'above' : 'below'}
+            />
+          </div>
+        {/if}
       </li>
     {/each}
   </ol>
@@ -60,8 +58,8 @@
 <style>
   .timeline {
     position: relative;
-    width: min(68rem, calc(100% - 2rem));
-    height: 17rem;
+    width: min(72rem, calc(100% - 1.5rem));
+    height: 22rem;
     margin: 0 auto;
     pointer-events: none;
   }
@@ -76,8 +74,8 @@
     background: linear-gradient(
       90deg,
       transparent 0%,
-      rgba(232, 238, 248, 0.38) 12%,
-      rgba(232, 238, 248, 0.38) 88%,
+      rgba(232, 238, 248, 0.34) 10%,
+      rgba(232, 238, 248, 0.34) 90%,
       transparent 100%
     );
   }
@@ -85,7 +83,7 @@
   .stops {
     list-style: none;
     margin: 0;
-    padding: 0 4%;
+    padding: 0 3%;
     height: 100%;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -98,18 +96,17 @@
     height: 100%;
   }
 
-  /* bubble sits above or below the centered rail */
   .stop.above .bubble {
     position: absolute;
     left: 50%;
-    bottom: calc(50% + 1.35rem);
+    bottom: calc(50% + 1.55rem);
     transform: translateX(-50%);
   }
 
   .stop.below .bubble {
     position: absolute;
     left: 50%;
-    top: calc(50% + 1.35rem);
+    top: calc(50% + 1.55rem);
     transform: translateX(-50%);
   }
 
@@ -117,10 +114,10 @@
     position: absolute;
     left: 50%;
     width: 1px;
-    height: 1.35rem;
-    background: rgba(232, 238, 248, 0.4);
+    height: 1.55rem;
+    background: rgba(232, 238, 248, 0.36);
     transform: translateX(-50%);
-    transition: background 160ms ease;
+    transition: background 200ms ease;
   }
 
   .stop.above .tick {
@@ -132,110 +129,27 @@
   }
 
   .stop.hot .tick {
-    background: rgba(210, 235, 255, 0.85);
+    background: rgba(220, 210, 255, 0.85);
   }
 
   .bubble {
-    width: 6.75rem;
-    height: 6.75rem;
+    --size: 9.25rem;
+    width: var(--size);
+    height: var(--size);
     border-radius: 50%;
-    border: 1px solid rgba(230, 245, 255, 0.28);
+    border: 0;
     padding: 0;
     margin: 0;
+    background: transparent;
     cursor: pointer;
     pointer-events: auto;
-    isolation: isolate;
-    overflow: visible;
     outline: none;
     appearance: none;
     -webkit-appearance: none;
-    background:
-      radial-gradient(circle at 28% 22%, rgba(255, 255, 255, 0.38) 0%, rgba(255, 255, 255, 0.08) 18%, transparent 38%),
-      radial-gradient(circle at 72% 76%, rgba(90, 255, 190, 0.1) 0%, transparent 40%),
-      radial-gradient(circle at 82% 28%, rgba(190, 120, 255, 0.12) 0%, transparent 38%);
-    box-shadow:
-      inset 0 0 0 1px rgba(255, 255, 255, 0.14),
-      0 0 18px rgba(150, 110, 255, 0.18),
-      0 0 32px rgba(70, 220, 170, 0.08);
-    transition:
-      transform 260ms cubic-bezier(0.22, 1, 0.36, 1),
-      box-shadow 260ms ease,
-      border-color 260ms ease,
-      filter 260ms ease;
   }
 
   .bubble:focus-visible {
-    box-shadow:
-      inset 0 0 0 1px rgba(255, 255, 255, 0.28),
-      0 0 0 3px rgba(190, 150, 255, 0.75),
-      0 0 32px rgba(150, 110, 255, 0.4);
-  }
-
-  .stop.above .bubble:hover,
-  .stop.above .bubble.hovered,
-  .stop.above .bubble.active {
-    transform: translateX(-50%) scale(1.08);
-  }
-
-  .stop.below .bubble:hover,
-  .stop.below .bubble.hovered,
-  .stop.below .bubble.active {
-    transform: translateX(-50%) scale(1.08);
-  }
-
-  .bubble:hover,
-  .bubble.hovered {
-    border-color: rgba(200, 255, 230, 0.45);
-    box-shadow:
-      inset 0 0 0 1px rgba(255, 255, 255, 0.2),
-      0 0 24px rgba(170, 120, 255, 0.3),
-      0 0 46px rgba(80, 230, 180, 0.14);
-  }
-
-  .bubble.active {
-    border-color: rgba(230, 255, 245, 0.65);
-    box-shadow:
-      inset 0 0 0 1px rgba(255, 255, 255, 0.26),
-      0 0 30px rgba(180, 130, 255, 0.36),
-      0 0 54px rgba(90, 235, 185, 0.18);
-  }
-
-  .shine {
-    position: absolute;
-    top: 14%;
-    left: 18%;
-    width: 30%;
-    height: 20%;
-    border-radius: 50%;
-    background: linear-gradient(
-      160deg,
-      rgba(255, 255, 255, 0.5),
-      rgba(255, 255, 255, 0.08) 55%,
-      transparent
-    );
-    filter: blur(0.5px);
-    pointer-events: none;
-    opacity: 0.7;
-  }
-
-  .rim {
-    position: absolute;
-    inset: 6%;
-    border-radius: 50%;
-    border: 1px solid transparent;
-    background:
-      linear-gradient(135deg, rgba(190, 130, 255, 0.45), transparent 40%, rgba(90, 240, 190, 0.35))
-      border-box;
-    -webkit-mask:
-      linear-gradient(#000 0 0) padding-box,
-      linear-gradient(#000 0 0);
-    mask:
-      linear-gradient(#000 0 0) padding-box,
-      linear-gradient(#000 0 0);
-    -webkit-mask-composite: xor;
-    mask-composite: exclude;
-    opacity: 0.85;
-    pointer-events: none;
+    box-shadow: 0 0 0 2px rgba(200, 170, 255, 0.7);
   }
 
   .index {
@@ -243,136 +157,159 @@
     inset: 0;
     display: grid;
     place-items: center;
-    font-size: 0.95rem;
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    color: rgba(245, 248, 255, 0.92);
-    text-shadow: 0 1px 10px rgba(0, 0, 0, 0.55);
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    font-weight: 300;
+    letter-spacing: 0.04em;
+    color: rgba(245, 242, 255, 0.78);
+    text-shadow: 0 0 18px rgba(170, 130, 255, 0.55);
+    transition:
+      color 220ms ease,
+      transform 320ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  .stop.hot .index {
+    color: #fff;
+    transform: scale(1.08);
+  }
+
+  /* Soap-bubble look only when WebGL is unavailable. */
+  :global(body.no-webgl) .bubble {
+    border: 1px solid rgba(235, 245, 255, 0.35);
+    background:
+      radial-gradient(circle at 30% 24%, rgba(255, 255, 255, 0.55) 0%, transparent 30%),
+      radial-gradient(circle at 70% 78%, rgba(80, 255, 190, 0.22) 0%, transparent 40%),
+      radial-gradient(circle at 82% 30%, rgba(190, 120, 255, 0.28) 0%, transparent 36%);
+    box-shadow: inset 0 0 24px rgba(170, 120, 255, 0.2);
   }
 
   .meta {
     position: absolute;
     left: 50%;
     display: grid;
-    gap: 0.12rem;
+    gap: 0.15rem;
     text-align: center;
     width: max-content;
-    max-width: 8.5rem;
+    max-width: 9rem;
     transform: translateX(-50%);
-    transition: color 160ms ease;
   }
 
   .stop.above .meta {
-    bottom: calc(50% + 1.35rem + 6.75rem + 0.45rem);
+    bottom: calc(50% + 1.55rem + 9.25rem + 0.6rem);
   }
 
   .stop.below .meta {
-    top: calc(50% + 1.35rem + 6.75rem + 0.45rem);
+    top: calc(50% + 1.55rem + 9.25rem + 0.6rem);
+  }
+
+  .meta strong {
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    color: rgba(240, 238, 250, 0.88);
+    transition: color 200ms ease;
   }
 
   .stop.hot .meta strong {
     color: #fff;
   }
 
-  .meta strong {
-    font-size: 0.8rem;
-    font-weight: 600;
-  }
-
   .meta small {
     color: var(--text-muted);
-    font-size: 0.7rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+  }
+
+  /* Hover card sits in the empty half of the column, across the rail. */
+  .card-slot {
+    position: absolute;
+    left: 50%;
+    z-index: 6;
+    width: min(17.5rem, calc(100% + 3rem));
+    transform: translateX(-50%);
+    pointer-events: none;
+  }
+
+  .stop.below .card-slot {
+    bottom: calc(50% + 0.8rem);
+  }
+
+  .stop.above .card-slot {
+    top: calc(50% + 0.8rem);
+  }
+
+  @media (max-width: 900px) {
+    .timeline {
+      height: 19rem;
+    }
+
+    .bubble {
+      --size: 7.5rem;
+    }
+
+    .stop.above .meta {
+      bottom: calc(50% + 1.55rem + 7.5rem + 0.5rem);
+    }
+
+    .stop.below .meta {
+      top: calc(50% + 1.55rem + 7.5rem + 0.5rem);
+    }
   }
 
   @media (max-width: 720px) {
     .timeline {
-      height: 15rem;
-    }
-
-    .stops {
-      padding: 0 2%;
-      gap: 0.4rem;
+      height: 16rem;
     }
 
     .bubble {
-      width: 4.4rem;
-      height: 4.4rem;
+      --size: 5.4rem;
+    }
+
+    .index {
+      font-size: 1rem;
     }
 
     .stop.above .bubble {
-      bottom: calc(50% + 0.9rem);
+      bottom: calc(50% + 1rem);
     }
 
     .stop.below .bubble {
-      top: calc(50% + 0.9rem);
+      top: calc(50% + 1rem);
     }
 
     .tick {
-      height: 0.9rem;
+      height: 1rem;
     }
 
     .stop.above .meta {
-      bottom: calc(50% + 0.9rem + 4.4rem + 0.4rem);
+      bottom: calc(50% + 1rem + 5.4rem + 0.4rem);
     }
 
     .stop.below .meta {
-      top: calc(50% + 0.9rem + 4.4rem + 0.4rem);
+      top: calc(50% + 1rem + 5.4rem + 0.4rem);
     }
 
     .meta {
-      max-width: 4.8rem;
+      max-width: 5rem;
     }
 
     .meta strong {
       font-size: 0.72rem;
     }
 
-    .meta small {
-      font-size: 0.64rem;
-    }
-
-    .index {
-      font-size: 0.8rem;
-    }
-  }
-
-  @media (max-width: 480px) {
-    .timeline {
-      height: 13rem;
-    }
-
-    .bubble {
-      width: 3.6rem;
-      height: 3.6rem;
-    }
-
-    .stop.above .bubble {
-      bottom: calc(50% + 0.75rem);
-    }
-
-    .stop.below .bubble {
-      top: calc(50% + 0.75rem);
-    }
-
-    .stop.above .meta {
-      bottom: calc(50% + 0.75rem + 3.6rem + 0.35rem);
-    }
-
-    .stop.below .meta {
-      top: calc(50% + 0.75rem + 3.6rem + 0.35rem);
+    .stop.above .card-slot,
+    .stop.below .card-slot {
+      position: fixed;
+      top: auto;
+      bottom: 0.85rem;
+      width: calc(100% - 1.5rem);
     }
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .bubble,
-    .stop.above .bubble:hover,
-    .stop.above .bubble.hovered,
-    .stop.above .bubble.active,
-    .stop.below .bubble:hover,
-    .stop.below .bubble.hovered,
-    .stop.below .bubble.active {
+    .index {
       transition: none;
-      transform: translateX(-50%);
     }
   }
 </style>
