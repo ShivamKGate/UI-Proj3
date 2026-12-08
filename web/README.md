@@ -28,8 +28,11 @@ Pages must use **GitHub Actions** as its source in the repository settings.
 - Chart fixes: nominal bars, `YYYY-Qn` dates, log-scale scatter
 - Responsive breakpoints + `prefers-reduced-motion`
 
+## Documentation
+
+Class writeup with screenshots: [`../documentation.md`](../documentation.md)
+
 ## Still open (showcase)
 
-1. Screenshots + short demo video
-2. Problem / impact writeup for class docs
-3. Optional: arrow-key timeline nav
+1. Short demo video (link in `documentation.md`)
+2. Optional: arrow-key timeline nav
